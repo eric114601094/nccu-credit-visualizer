@@ -1,0 +1,426 @@
+{
+  "title": "外交學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "112",
+    "gopnum": "",
+    "depnum": "203"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 外交學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝112學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 經濟學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 000219 不限 000219 無 政治學 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 000226 不限 000226 無 國際關係 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 無 中國大陸研究 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 203066 需為本系開課 203066 無 中國外交史 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 203010 需為本系開課 203010 無 西洋外交史 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 203009 需為本系開課 203009 無 國際安全 必修 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 國際關係 國際政治經濟學 必修 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 國際關係 比較政府與政治 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 政治學 國際組織 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 203004 需為本系開課 203004 國際關係 質性與量化研究方法導論 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 國際公法 必修 4 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 203007 需為本系開課 203007 國際關係 領導與外交決策分析 必修 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係 國際談判 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 國際關係 區域研究—中東國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—北美國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—拉丁美洲國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—東北亞國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—東南亞國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—非洲國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—俄國與東歐國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—南亞國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—歐盟國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 區域研究—澳紐與大洋洲國際關係 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 國際行銷 群B 2 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 至少四選一。 國際金融 群B 2 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 至少四選一。 國際貿易 群B 2 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 至少四選一。 國際經濟 群B 2 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 至少四選一。 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：至少十選一。此科目限制人數，但修習相關第二外語者優先選課。 群B：至少四選一。 修課特殊規定： 本系必修共51學分，校定通識28學分，體育必修課4學分，選修45學分。 多修習之必修課程可採計為選修學分，學程、輔系、雙主修學分亦可列入選修。 本系必修（含群修）課程以修習本系開設之課程為原則，如因特殊原因擬修習他系科目名稱、學分數及學期數相同或學分數、學期數較多之相同名稱科目時，修習前需經本系同意，並依本表規定採計學分。 學生修習本表所列單學期相同科目名稱之學年課時，需修習期滿並及格，始得依本表採計學分，下學期科目學分認定為選修學分。 本系開設之必修科目不收外系生（區域研究例外），輔系及雙主修學生不在此限。 全民國防教育軍事訓練及體育選修課不採計為畢業學分。 依本校「外國學生入學招生規定」第四條規定，外國學生畢業前須通過「華語文能力測驗」基礎級檢定，未通過者應自費修習本校華語特別班四學期（每學期一門）且及格。 辦公室電話： 50916 觀看其他系必修科目表 ",
+  "course_count": 28,
+  "courses": [
+    {
+      "name": "經濟學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000219",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000219",
+      "note": "無"
+    },
+    {
+      "name": "政治學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000226",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000226",
+      "note": "無"
+    },
+    {
+      "name": "國際關係",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中國大陸研究",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "203066",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "203066",
+      "note": "無"
+    },
+    {
+      "name": "中國外交史",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "203010",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "203010",
+      "note": "無"
+    },
+    {
+      "name": "西洋外交史",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "203009",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "203009",
+      "note": "無"
+    },
+    {
+      "name": "國際安全",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係"
+    },
+    {
+      "name": "國際政治經濟學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係"
+    },
+    {
+      "name": "比較政府與政治",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "政治學"
+    },
+    {
+      "name": "國際組織",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "203004",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "203004",
+      "note": "國際關係"
+    },
+    {
+      "name": "質性與量化研究方法導論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "國際公法",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "203007",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "203007",
+      "note": "國際關係"
+    },
+    {
+      "name": "領導與外交決策分析",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係"
+    },
+    {
+      "name": "國際談判",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係"
+    },
+    {
+      "name": "區域研究—中東國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—北美國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—拉丁美洲國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—東北亞國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—東南亞國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—非洲國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—俄國與東歐國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—南亞國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—歐盟國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "區域研究—澳紐與大洋洲國際關係",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "國際關係、比較政府與政治\r\n至少十選一。此科目限制人數，但修習相關第二外語者優先選課。"
+    },
+    {
+      "name": "國際行銷",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "至少四選一。"
+    },
+    {
+      "name": "國際金融",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "至少四選一。"
+    },
+    {
+      "name": "國際貿易",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "至少四選一。"
+    },
+    {
+      "name": "國際經濟",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "至少四選一。"
+    }
+  ]
+}

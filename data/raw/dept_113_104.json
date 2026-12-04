@@ -1,0 +1,153 @@
+{
+  "title": "哲學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "113",
+    "gopnum": "",
+    "depnum": "104"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 哲學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝113學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 西洋哲學史（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 10400700 需為本系開課 10400700 無 哲學概論 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 10400100 需為本系開課 10400100 無 西洋哲學史（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 10408200 需為本系開課 10408200 無 邏輯 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 10404900 需為本系開課 10404900 無 中國哲學史（一） 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 10400600 需為本系開課 10400600 無 倫理學 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 10400500 需為本系開課 10400500 無 中國哲學史（二） 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 10407700 需為本系開課 10407700 無 知識論 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 10400300 需為本系開課 10400300 無 形上學 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 10400200 需為本系開課 10400200 無 哲學進階課程 群A 24 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 1.除專業必修科目（共27學分）外，需修習本系開設之群修「哲學進階課程」24學分。 2.體育選修課只承認１學分為畢業學分，全民國防教育軍事訓練不列入畢業學分。 辦公室電話： 62361 觀看其他系必修科目表 ",
+  "course_count": 10,
+  "courses": [
+    {
+      "name": "西洋哲學史（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10400700",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10400700",
+      "note": "無"
+    },
+    {
+      "name": "哲學概論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10400100",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10400100",
+      "note": "無"
+    },
+    {
+      "name": "西洋哲學史（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10408200",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10408200",
+      "note": "無"
+    },
+    {
+      "name": "邏輯",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10404900",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10404900",
+      "note": "無"
+    },
+    {
+      "name": "中國哲學史（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10400600",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10400600",
+      "note": "無"
+    },
+    {
+      "name": "倫理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10400500",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10400500",
+      "note": "無"
+    },
+    {
+      "name": "中國哲學史（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10407700",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10407700",
+      "note": "無"
+    },
+    {
+      "name": "知識論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10400300",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10400300",
+      "note": "無"
+    },
+    {
+      "name": "形上學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "10400200",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "10400200",
+      "note": "無"
+    },
+    {
+      "name": "哲學進階課程",
+      "type": "群A",
+      "credits": "24",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    }
+  ]
+}

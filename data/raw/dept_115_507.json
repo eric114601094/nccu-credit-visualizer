@@ -1,0 +1,149 @@
+{
+  "title": "韓國語文學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "115",
+    "gopnum": "",
+    "depnum": "507"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 韓國語文學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝115學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 初級韓國語 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 韓語口說訓練（一） 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 韓國學概論 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 中級韓國語 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 初級韓國語 韓語口說訓練（二） 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 韓語口說訓練（一） 韓語語法與應用 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 初級韓國語 高級韓國語 必修 6 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 中級韓國語 韓文寫作 必修 6 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 韓語語法與應用 韓語口說訓練（三） 必修 6 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 韓語口說訓練（二） 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 1.階梯式課程受擋修之限制。 2.全民國防教育軍事訓練與體育選修課各採計兩學分為畢業學分。 3.歷年國內校際選課學分總數，不得超過最低應修畢業學分數1/4。 4.其餘規定依本系選課、學分承認注意事項及學校規定辦理。 辦公室電話： 62311 觀看其他系必修科目表 ",
+  "course_count": 9,
+  "courses": [
+    {
+      "name": "初級韓國語",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "韓語口說訓練（一）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "韓國學概論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中級韓國語",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "初級韓國語"
+    },
+    {
+      "name": "韓語口說訓練（二）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "韓語口說訓練（一）"
+    },
+    {
+      "name": "韓語語法與應用",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "初級韓國語"
+    },
+    {
+      "name": "高級韓國語",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "中級韓國語"
+    },
+    {
+      "name": "韓文寫作",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "韓語語法與應用"
+    },
+    {
+      "name": "韓語口說訓練（三）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "韓語口說訓練（二）"
+    }
+  ]
+}

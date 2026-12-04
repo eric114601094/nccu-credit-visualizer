@@ -1,0 +1,367 @@
+{
+  "title": "政治學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "111",
+    "gopnum": "",
+    "depnum": "202"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 政治學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝111學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 政治哲學概論 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 無 政治學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 統計學 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 無 中華民國憲法及政府 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 比較政府與政治 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 政治學 政治學方法論 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 統計學 社會學 群A 3 1 無 無 無 無 無 無 無 無 不限 無 需為本院開課 無 三選一 經濟學 群A 3 1 無 無 無 無 無 無 無 無 不限 無 需為本院開課 無 三選一 公共政策 群A 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 三選一 中國政治思想史 群B 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群B：政治思想與歷史學門 至少6學分 中國政治思想典籍導讀 群B 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群B：政治思想與歷史學門 至少6學分 台灣政治史 群B 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群B：政治思想與歷史學門 至少6學分 自由、人權與市民社會 群B 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群B：政治思想與歷史學門 至少6學分 西洋政治思想史 群B 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群B：政治思想與歷史學門 至少6學分 西洋政治思想典籍導讀 群B 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群B：政治思想與歷史學門 至少6學分 意識型態理論 群B 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群B：政治思想與歷史學門 至少6學分 中國大陸政府與政治 群C 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群C：比較政治學門 至少6學分 兩岸關係概論 群C 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群C：比較政治學門 至少6學分 拉丁美洲政府與政治 群C 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群C：比較政治學門 至少6學分 東亞政府與政治 群C 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群C：比較政治學門 至少6學分 國際關係 群C 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群C：比較政治學門 至少6學分 歐陸政府與政治 群C 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群C：比較政治學門 至少6學分 民意與調查 群D 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群D：經驗政治學門 至少選修6學分 政黨政治 群D 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群D：經驗政治學門 至少選修6學分 計量分析軟體在社會科學的應用 群D 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群D：經驗政治學門 至少選修6學分 國會與立法行為 群D 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群D：經驗政治學門 至少選修6學分 經驗政治理論 群D 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群D：經驗政治學門 至少選修6學分 選舉與投票行為 群D 3 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 群D：經驗政治學門 至少選修6學分 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：三選一 群B：政治思想與歷史學門 至少6學分 群C：比較政治學門 至少6學分 群D：經驗政治學門 至少選修6學分 修課特殊規定： 1.修習「政治學」且及格者，得修習「比較政府與政冶」。 修習「統計學」且及格者，得修習「政治學方法論」。 2.「政治思想與歷史學門」應至少選修6學分、「比較政治學門」應至少選修6學分、「經驗政治學門」應至少選修6學分。 3.本系主修生應專業必修33學分，群修18學分，共計51學分。畢業學分128學分。 4.外系輔修本系學生另見輔系科目表。 5.體育選修課及全民國防教育軍事訓練不計入畢業學分。 6.必(群)修科目單學期課程，修習全學年科目上學期學分數逾規定上限時，依必(群)修科目表所訂該科目學分數採計學分，修習該科目下學期課程亦計入外系選修學分計算。 辦公室電話： 50772 觀看其他系必修科目表 ",
+  "course_count": 28,
+  "courses": [
+    {
+      "name": "政治哲學概論",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "政治學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "統計學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中華民國憲法及政府",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "比較政府與政治",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "政治學"
+    },
+    {
+      "name": "政治學方法論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "統計學"
+    },
+    {
+      "name": "社會學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "三選一"
+    },
+    {
+      "name": "經濟學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "三選一"
+    },
+    {
+      "name": "公共政策",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "三選一"
+    },
+    {
+      "name": "中國政治思想史",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B：政治思想與歷史學門 至少6學分"
+    },
+    {
+      "name": "中國政治思想典籍導讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群B：政治思想與歷史學門 至少6學分"
+    },
+    {
+      "name": "台灣政治史",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群B：政治思想與歷史學門 至少6學分"
+    },
+    {
+      "name": "自由、人權與市民社會",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群B：政治思想與歷史學門 至少6學分"
+    },
+    {
+      "name": "西洋政治思想史",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B：政治思想與歷史學門 至少6學分"
+    },
+    {
+      "name": "西洋政治思想典籍導讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群B：政治思想與歷史學門 至少6學分"
+    },
+    {
+      "name": "意識型態理論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群B：政治思想與歷史學門 至少6學分"
+    },
+    {
+      "name": "中國大陸政府與政治",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群C：比較政治學門 至少6學分"
+    },
+    {
+      "name": "兩岸關係概論",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群C：比較政治學門 至少6學分"
+    },
+    {
+      "name": "拉丁美洲政府與政治",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群C：比較政治學門 至少6學分"
+    },
+    {
+      "name": "東亞政府與政治",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群C：比較政治學門 至少6學分"
+    },
+    {
+      "name": "國際關係",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群C：比較政治學門 至少6學分"
+    },
+    {
+      "name": "歐陸政府與政治",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群C：比較政治學門 至少6學分"
+    },
+    {
+      "name": "民意與調查",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群D：經驗政治學門 至少選修6學分"
+    },
+    {
+      "name": "政黨政治",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群D：經驗政治學門 至少選修6學分"
+    },
+    {
+      "name": "計量分析軟體在社會科學的應用",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群D：經驗政治學門 至少選修6學分"
+    },
+    {
+      "name": "國會與立法行為",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群D：經驗政治學門 至少選修6學分"
+    },
+    {
+      "name": "經驗政治理論",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群D：經驗政治學門 至少選修6學分"
+    },
+    {
+      "name": "選舉與投票行為",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "群D：經驗政治學門 至少選修6學分"
+    }
+  ]
+}

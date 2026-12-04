@@ -1,0 +1,246 @@
+{
+  "title": "阿拉伯語文學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "111",
+    "gopnum": "",
+    "depnum": "502"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 阿拉伯語文學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝111學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 阿拉伯語（一） 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 應用阿拉伯語（一） 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 伊斯蘭阿拉伯世界概論：歷史與社會 必修 2 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 修讀學期依實際開課規劃調整 伊斯蘭阿拉伯世界概論：語言與文學 必修 2 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 修讀學期依實際開課規劃調整 阿拉伯語聽力（一） 必修 1 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 阿拉伯語詞法概論 必修 2 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語（一） 阿拉伯語（二） 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語（一） 阿拉伯語語法（一） 必修 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語（一） 應用阿拉伯語（二） 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 應用阿拉伯語（一） 阿拉伯語聽力（二） 必修 1 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語聽力（一） 阿拉伯語聽力（三） 必修 1 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語聽力（二） 阿拉伯語（三） 必修 4 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語（二） 阿拉伯語語法（二） 必修 2 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語語法（一） 阿拉伯語詞法學 必修 2 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語詞法概論 阿拉伯語（四） 必修 4 2 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 阿拉伯語（三） 媒體阿拉伯語 必修 2 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本系開課 無 阿拉伯語（三） 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 一、全民國防教育軍事訓練及體育選修課不列入本系畢業學分。 二、其餘規定依本系選課、學分承認注意事項及學校規定辦理。 辦公室電話： 63401 觀看其他系必修科目表 ",
+  "course_count": 16,
+  "courses": [
+    {
+      "name": "阿拉伯語（一）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "應用阿拉伯語（一）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "伊斯蘭阿拉伯世界概論：歷史與社會",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "修讀學期依實際開課規劃調整"
+    },
+    {
+      "name": "伊斯蘭阿拉伯世界概論：語言與文學",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "修讀學期依實際開課規劃調整"
+    },
+    {
+      "name": "阿拉伯語聽力（一）",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "阿拉伯語詞法概論",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（一）"
+    },
+    {
+      "name": "阿拉伯語（二）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（一）"
+    },
+    {
+      "name": "阿拉伯語語法（一）",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（一）"
+    },
+    {
+      "name": "應用阿拉伯語（二）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "應用阿拉伯語（一）"
+    },
+    {
+      "name": "阿拉伯語聽力（二）",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語聽力（一）"
+    },
+    {
+      "name": "阿拉伯語聽力（三）",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語聽力（二）"
+    },
+    {
+      "name": "阿拉伯語（三）",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（二）"
+    },
+    {
+      "name": "阿拉伯語語法（二）",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語語法（一）"
+    },
+    {
+      "name": "阿拉伯語詞法學",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語詞法概論"
+    },
+    {
+      "name": "阿拉伯語（四）",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（三）"
+    },
+    {
+      "name": "媒體阿拉伯語",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（三）"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "title": "應用數學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "115",
+    "gopnum": "",
+    "depnum": "701"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 應用數學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝115學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 微積分 必修 8 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 計算機程式 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 數學導論 必修 2 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 離散數學 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 線性代數 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 高等微積分 必修 8 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 微分方程 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 機率論 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 統計學 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 代數學 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 作業研究 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 數值分析 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 複變函數論 必修 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 無 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 1.校共同必修包含通識及體育必修課，依本校規定修習，請注意各類通識必須修畢學分數之上下限，超修通識不採計為畢業學分。 2.本系專業必修51學分，請參照本表，且須於本系修習。未經本系核准，不得以外系相同名稱課程替代。單學期必修科目，學生如修習外系相同名稱課程，全學年上學期學分數逾規定上限時，依本表所定科目學分數採計學分；修習該科目下學期課程亦得計入本系選修學分計算。 3.選修學分包含本系專業選修、外系(校)選修、學程、輔系及雙主修等。全民國防教育軍事訓練及體育選修課各採計四學分為畢業學分。 辦公室電話： 62370 觀看其他系必修科目表 ",
+  "course_count": 13,
+  "courses": [
+    {
+      "name": "微積分",
+      "type": "必修",
+      "credits": "8",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "計算機程式",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "數學導論",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "離散數學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "線性代數",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "高等微積分",
+      "type": "必修",
+      "credits": "8",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "微分方程",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "機率論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "統計學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "代數學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "作業研究",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "數值分析",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "複變函數論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    }
+  ]
+}

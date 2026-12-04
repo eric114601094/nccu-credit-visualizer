@@ -1,0 +1,4922 @@
+[
+  {
+    "code": "031004",
+    "name": "國文－古典詩選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:文、理、傳播、外語、創國、資訊學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031007",
+    "name": "國文－古典散文選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:教育、法、社科、國務學院",
+    "semesters": [
+      "1122",
+      "1142"
+    ]
+  },
+  {
+    "code": "031008",
+    "name": "國文－古典小說選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:教育、法、社科、國際事務學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031009",
+    "name": "國文－古典戲曲選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:商學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "031010",
+    "name": "國文－現代詩歌選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:商學院",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "031012",
+    "name": "國文－現代小說選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:文、理、傳播、外語、創國、資訊學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "031013",
+    "name": "國文－臺灣文學選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:商學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031014",
+    "name": "國文－中國思想名作選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:教育、法、社科、國際事務學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031015",
+    "name": "國文─中國神話選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:教育、法、社科、國際事務學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142"
+    ]
+  },
+  {
+    "code": "031017",
+    "name": "國文－中國語言文字名作選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:文、理、傳播、外語、創國、資訊學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031022",
+    "name": "進階國文—張愛玲小說",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:修習及格「國文」3學分後，始得修習本科目。",
+    "semesters": [
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "031023",
+    "name": "國文－臺灣語言與文化選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:文、理、傳播、外語、創國、資訊學院",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031024",
+    "name": "進階國文－近代小說選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:修習及格「國文」3學分後，始得修習本科目。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1142"
+    ]
+  },
+  {
+    "code": "031025",
+    "name": "國文－入門班",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "英文",
+    "note": "＠備註:（全英文授課課程、有足夠英文授課課程可滿足畢業需求之系所學生）以灌檔方式匯入名單",
+    "semesters": [
+      "1132",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031026",
+    "name": "國文－基礎班",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:（外國學生）於加簽暨退課階段可經由授課教師評估進行班別調整",
+    "semesters": [
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031027",
+    "name": "國文－進階班",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:（僑生）於加簽暨退課階段可經由授課教師評估進行班別調整",
+    "semesters": [
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "031031",
+    "name": "國文",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:中文系",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "031032",
+    "name": "國文",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:僑生組",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "031033",
+    "name": "國文",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:外籍生組",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "031219",
+    "name": "進階國文─大眾文化中的戲曲身影",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:修習及格「國文」3學分後，始得修習本科目。",
+    "semesters": [
+      "1121",
+      "1132"
+    ]
+  },
+  {
+    "code": "031225",
+    "name": "進階國文—紅樓夢",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:修習及格「國文」3學分後，始得修習本科目。",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "031226",
+    "name": "進階國文—書法名作欣賞與臨摹",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "中文通識"
+    ],
+    "raw_lmt_kind": "中文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:修習及格「國文」3學分後，始得修習本科目。",
+    "semesters": [
+      "1122",
+      "1132",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "032001",
+    "name": "大學英文（一）",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "外文通識"
+    ],
+    "raw_lmt_kind": "外文通識",
+    "department": "外文中",
+    "language": "英文",
+    "note": "＠備註:文、理、教育、資訊學院修讀",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "032002",
+    "name": "大學英文（二）",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "外文通識"
+    ],
+    "raw_lmt_kind": "外文通識",
+    "department": "外文中",
+    "language": "英文",
+    "note": "＠備註:文、理、教育、資訊學院修讀",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041005",
+    "name": "士人、社會與國家",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1151"
+    ]
+  },
+  {
+    "code": "041025",
+    "name": "台灣電影史：藝術、文化、社會與政治",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台史所",
+    "language": "中文",
+    "note": "＠備註:道藩樓320224視聽教室",
+    "semesters": [
+      "1121",
+      "1131"
+    ]
+  },
+  {
+    "code": "041026",
+    "name": "台灣歷史與文化",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041038",
+    "name": "當代台灣旅行文學欣賞",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041042",
+    "name": "電影藝術",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台史所",
+    "language": "中文",
+    "note": "＠備註:道藩樓320224視聽教室",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1151"
+    ]
+  },
+  {
+    "code": "041089",
+    "name": "近代台灣人物",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "041092",
+    "name": "圖書資訊應用",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "圖檔所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "041095",
+    "name": "客家語言與文化",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041097",
+    "name": "轉型期與近代東亞: 從1930年代到1940年代",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041099",
+    "name": "文明發展與歷史思惟",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:TA二E",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041100",
+    "name": "生命價值與哲學思惟",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "哲學系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041114",
+    "name": "近代日本經濟史概論",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台史所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1132"
+    ]
+  },
+  {
+    "code": "041115",
+    "name": "語言與生活",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "041116",
+    "name": "語言與文化：以美式英文為例",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1132",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041119",
+    "name": "創造力",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "師培中",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132"
+    ]
+  },
+  {
+    "code": "041123",
+    "name": "生命探索與宗教文化",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "宗教所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041125",
+    "name": "台灣現代文學選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1142"
+    ]
+  },
+  {
+    "code": "041131",
+    "name": "從文學看戰後台韓歷史",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "041133",
+    "name": "近代臺灣歷史與人物",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台史所",
+    "language": "中文",
+    "note": "＠備註:(三)78為通識正課。(三)CD節為TA課，TA課隔週上課。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041135",
+    "name": "西方文學經典與人文思維",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041147",
+    "name": "中華文化英語課程：中國戲劇",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "041169",
+    "name": "阿拉伯大眾文化",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "阿文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1132"
+    ]
+  },
+  {
+    "code": "041172",
+    "name": "英美大眾小說：偵探和浪漫文類",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041175",
+    "name": "台灣電影與文學中的性別",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "041176",
+    "name": "風土、餐桌與台灣史",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1141"
+    ]
+  },
+  {
+    "code": "041177",
+    "name": "語言的人文與科學",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "語言所",
+    "language": "中文",
+    "note": "＠備註:7、8節上課，E為討論課；已選上或欲加簽者，第一堂課務必出席；欲加簽者請直接於第一週課堂出席，屆時將於課堂中抽籤決定，加簽以大四為優先。本課程原為「語言與世界文明」，已修過該課程者不得重複選課。",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041179",
+    "name": "古代希臘的歷史與文化",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1142"
+    ]
+  },
+  {
+    "code": "041181",
+    "name": "數位傳播與人文藝術",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "廣電系",
+    "language": "中文",
+    "note": "＠備註:修習過042072-00之\"數位傳播與文化\"的同學勿重覆修習本課程",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "041185",
+    "name": "台日文學名著選讀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1151"
+    ]
+  },
+  {
+    "code": "041186",
+    "name": "近代中國的性別知識建構",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1132"
+    ]
+  },
+  {
+    "code": "041187",
+    "name": "認識故宮名畫",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041191",
+    "name": "實用台灣閩南語",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "041193",
+    "name": "語言發展與認知、文化的交響",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1141"
+    ]
+  },
+  {
+    "code": "041194",
+    "name": "中東歐電影、文化與社會",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "斯語系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "041195",
+    "name": "藝術與當代社會",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "傳播學",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041196",
+    "name": "語言與手勢－比手說話",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141"
+    ]
+  },
+  {
+    "code": "041197",
+    "name": "走讀台灣文學地景",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1151"
+    ]
+  },
+  {
+    "code": "041198",
+    "name": "從少年書寫看臺灣",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "041201",
+    "name": "戰後台灣史與國際關係",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台史所",
+    "language": "日文",
+    "note": "＠備註:以日文語言參與期中、期末評量，註明於課程大綱。依授課情況彈性調整授課、評量方式。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "041202",
+    "name": "法語系國家文化入門",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歐文學系",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132"
+    ]
+  },
+  {
+    "code": "041203",
+    "name": "德語區現代藝術賞析",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歐文學系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "041204",
+    "name": "台語與台灣文化傳播",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132"
+    ]
+  },
+  {
+    "code": "041205",
+    "name": "音樂劇中的舞蹈",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英語授課",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "041206",
+    "name": "華語電影與當代文化",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "華文博程",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "041207",
+    "name": "解密生命樹：基督宗教傳統的跨時空之旅",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041208",
+    "name": "跟你談談「心」",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "心理系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "041209",
+    "name": "藝術、自我探索與文化溯源",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "歷史系",
+    "language": "中文",
+    "note": "＠備註:9/9第一次上課務必出席；第一次密集授課活動可選擇參加「祭典儀式田野調查」（選擇此方案者務必全程參與），或「研讀及觀賞教師所提供的指定書目、資料及影片」；第二次密集授課活動（兩天一夜身體探源體驗營）務必全程參與，未能配合者請勿選課。詳課綱。",
+    "semesters": [
+      "1131",
+      "1132"
+    ]
+  },
+  {
+    "code": "041210",
+    "name": "舞蹈與音樂",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "廣電系",
+    "language": "中文",
+    "note": "＠備註:修習過\"舞蹈的閱讀\"(041192001)者請勿重複修課",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "041211",
+    "name": "當代台灣電影、文化與社會",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "華文博程",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "041212",
+    "name": "數位時代下的閱聽文化",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "宗教所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1141"
+    ]
+  },
+  {
+    "code": "041213",
+    "name": "台語導論",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:本課程建議修習過「實用台灣閩南語」課程或是有台語基礎課程學生選修。",
+    "semesters": [
+      "1141"
+    ]
+  },
+  {
+    "code": "041214",
+    "name": "俄羅斯文學、電影與藝術",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "斯語系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "041215",
+    "name": "戲曲賞鑑與習藝實踐",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "中文系",
+    "language": "中文",
+    "note": "＠備註:曾修畢蔡欣欣老師111-1選修課、112-1、113-1、114-1中文通識者，請勿修習。",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "041216",
+    "name": "宗教朝聖與靈性旅遊",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "宗教所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "041217",
+    "name": "語用學：跨文化與數位溝通",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "英文系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "041218",
+    "name": "人造語言",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "語言所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1151"
+    ]
+  },
+  {
+    "code": "042001",
+    "name": "租稅與生活",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "財政系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1131"
+    ]
+  },
+  {
+    "code": "042004",
+    "name": "東南亞民族與現況",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "民族系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "042015",
+    "name": "全球化下西方社會與民族關係",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國發所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "042026",
+    "name": "保險糾紛介紹",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "風管系",
+    "language": "中文",
+    "note": "＠備註:1.本課程需撰寫畢業後第一個10年期間之[生涯規劃與風險管理]，不適合一、二年級修讀。2.大三/大四優先。",
+    "semesters": [
+      "1132",
+      "1141"
+    ]
+  },
+  {
+    "code": "042051",
+    "name": "經濟全球化與台商大陸投資",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國關通",
+    "language": "中文",
+    "note": "＠備註:第一堂課需出席，大三及大四優先。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042053",
+    "name": "歐洲政府與外交政策",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國關通",
+    "language": "中文",
+    "note": "＠備註:大四生優先。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042078",
+    "name": "現代經濟社會：歐洲經濟發展觀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "俄研所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1132",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "042089",
+    "name": "從漫畫看日本",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國關通",
+    "language": "中文",
+    "note": "＠備註:第一堂未到課，請於選課期間自行退選，未退選者，該科成績以零分計，本課只接受現場加簽。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142"
+    ]
+  },
+  {
+    "code": "042096",
+    "name": "歐盟的兩岸政策",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國關通",
+    "language": "中文",
+    "note": "＠備註:大四生優先。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042103",
+    "name": "由歷史事件看國際關係",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "外交系",
+    "language": "中文",
+    "note": "＠備註:第一堂課未到請自行退選，未退課該科以零分計算。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042112",
+    "name": "臺灣政治",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "政治系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042116",
+    "name": "生活中的經濟學",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "財政系",
+    "language": "中文",
+    "note": "＠備註:星期四下午1600-1800，及星期一討論課（每兩週一次 週一12:10-14:00）。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042121",
+    "name": "當代日中台關係",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "日本碩學程",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141"
+    ]
+  },
+  {
+    "code": "042126",
+    "name": "同志文學在東亞",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "台文所",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "042131",
+    "name": "全球經濟與勞工問題",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "勞工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "042133",
+    "name": "社會學動動腦",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "社會系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042136",
+    "name": "身心障礙與台灣藝文",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "042137",
+    "name": "法學素養",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "法學院",
+    "language": "中文",
+    "note": "＠備註:核心通識課程，法律系學生不得選修",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042138",
+    "name": "媒體素養",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "傳播學",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042139",
+    "name": "認識智慧財產權",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "科管智財所",
+    "language": "中文",
+    "note": "＠備註:四78節為正課，四E節為TA討論課",
+    "semesters": [
+      "1121",
+      "1131",
+      "1132",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042142",
+    "name": "環視全球－挑戰國際視野",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國務院",
+    "language": "中文",
+    "note": "＠備註:正課時間為D5節，TA討論課時間為第6節（每週1節課）。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042143",
+    "name": "溝通與協商",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "公行系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "042156",
+    "name": "中國大陸概論",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國發所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042164",
+    "name": "瞭解國際經濟法",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "國貿系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042166",
+    "name": "國際法導論",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "外交系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1131",
+      "1142"
+    ]
+  },
+  {
+    "code": "042172",
+    "name": "設計思考",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "傳播學",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042176",
+    "name": "從土耳其看世界",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "土文系",
+    "language": "中文",
+    "note": "＠備註:欲加簽同學第一週必須出席，視教室大小決定加簽人數。來信詢問者，概不受理。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132"
+    ]
+  },
+  {
+    "code": "042179",
+    "name": "運動產業實務",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "體育室",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "042181",
+    "name": "教育探索與自我學習",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "教育系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042183",
+    "name": "歐亞樞紐下的土耳其",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "土文系",
+    "language": "中文",
+    "note": "＠備註:欲加簽同學第一週必須出席，視教室大小決定加簽人數。來信詢問者，概不受理。",
+    "semesters": [
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042188",
+    "name": "環境變遷與大眾傳播",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "傳播學",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "042192",
+    "name": "風土、生活與產業",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "地政系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042193",
+    "name": "地方創生入門－空間結構與課題分析",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "地政系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042194",
+    "name": "戰後日本外交史與經濟外交",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "日本碩學程",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1142"
+    ]
+  },
+  {
+    "code": "042195",
+    "name": "組織中的關係管理",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "廣告系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "042196",
+    "name": "年輕人須具備的期貨知識",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "創國學院",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "042197",
+    "name": "資訊社會與勞工權利",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "法律系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042198",
+    "name": "社會創新與未來創造",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "傳播學",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "042200",
+    "name": "認識勞資關係與勞動權益",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "勞工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042201",
+    "name": "誰來審判？國民法官就是你",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "創國學院",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "042202",
+    "name": "對抗貧窮的社會行動與倡議",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "社工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042203",
+    "name": "職涯發展與求職策略",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "勞工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "042204",
+    "name": "行銷傳播概論",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "廣告系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1151"
+    ]
+  },
+  {
+    "code": "042205",
+    "name": "俄國現勢",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "俄研所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "042206",
+    "name": "全球網路治理",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "公行系",
+    "language": "中文",
+    "note": "＠備註:本課程為同步遠距課程，與陽明交大合開，修課學生須自備筆電",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "042207",
+    "name": "地方創生入門",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "地政系",
+    "language": "中文",
+    "note": "＠備註:已修過「地方創生入門－空間結構與課題分析」與「地方創生入門—產業與解決方案」者請勿重複修習",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "042208",
+    "name": "知識型網紅面面觀",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "華文碩程",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1151"
+    ]
+  },
+  {
+    "code": "042209",
+    "name": "設計思維與創意開發",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "公行系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131",
+      "1132",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "042210",
+    "name": "從臺灣放眼當代日本",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "日本碩學程",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "042212",
+    "name": "移民／工人權與多元文化",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "社工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "042213",
+    "name": "去成長",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "歐文學系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "042214",
+    "name": "韌命之路：選讀經典、探索永續",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "042215",
+    "name": "人工智慧與社會",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課/授課教師: 黃凱紳",
+    "semesters": [
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "042216",
+    "name": "科技地緣政治時代的科技法政策、外交與國家安全",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "042217",
+    "name": "AI、性別與勞動",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "勞工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "042218",
+    "name": "認識台灣新住民—了解文化與歷史以實踐有效的溝通",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "民族系",
+    "language": "中文",
+    "note": "＠備註:此課程為暑期密集授課，計入114學年度上學期之學分與成績。",
+    "semesters": [
+      "1141"
+    ]
+  },
+  {
+    "code": "042219",
+    "name": "商標權管理與品牌競爭",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "法學院",
+    "language": "中文",
+    "note": "＠備註:法律系同學不得選修",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "042220",
+    "name": "永續發展與地方創生",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "042221",
+    "name": "人工智慧與法律",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "法學院",
+    "language": "中文",
+    "note": "＠備註:法律系同學不得選修",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "042222",
+    "name": "人本交通與永續校園規劃",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "地政系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "042223",
+    "name": "咖啡、香蕉與晶片：全球經濟的勞動故事",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "勞工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1151"
+    ]
+  },
+  {
+    "code": "043010",
+    "name": "生活中的律動",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "應物所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "043016",
+    "name": "生活中的生命科學",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "神科所",
+    "language": "中文",
+    "note": "＠備註:78節為正課、CD節為討論課",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "043021",
+    "name": "探索遺傳特性",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "神科所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "043024",
+    "name": "物理學史與人類文明",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "應物所",
+    "language": "中文",
+    "note": "＠備註:第7、8節為正課，第E節為討論課。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "043025",
+    "name": "大腦與我",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "神科所",
+    "language": "中文",
+    "note": "＠備註:78節為正課、CD節為討論課、欲選修者第1堂課須出席",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "043027",
+    "name": "科技與人文社會",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "科管智財所",
+    "language": "中文",
+    "note": "＠備註:二78節為正課，二E節為TA討論課",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "043030",
+    "name": "數學、邏輯與人生",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "應數系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "043031",
+    "name": "心理與生活",
+    "credits": 3,
+    "is_core": true,
+    "dimensions": [
+      "核心通識",
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "心理系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1141",
+      "1142"
+    ]
+  },
+  {
+    "code": "043033",
+    "name": "藥你康健、遠離毒惑（禍）",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "神科所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "043042",
+    "name": "醫病風險數據與醫療（照護）管理",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "神科所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "043043",
+    "name": "數位遊戲與社會",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "廣告系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "043045",
+    "name": "睡眠與健康",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "神科所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "043048",
+    "name": "星空捎來的信",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "應物所",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "044006",
+    "name": "基督教與社會",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "東亞所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1142"
+    ]
+  },
+  {
+    "code": "044008",
+    "name": "民族文學",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "民族系",
+    "language": "中文",
+    "note": "＠備註:第一次上課未到，形同未選，請自行退選。加簽在第一次上課時間內處理，預期不受理。",
+    "semesters": [
+      "1122",
+      "1141"
+    ]
+  },
+  {
+    "code": "044014",
+    "name": "國際關係理論與現勢",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "外交系",
+    "language": "中文",
+    "note": "＠備註:第一堂課未到請自行退選，未退課該科以零分計算。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "044022",
+    "name": "俄國文化與社會",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "斯語系",
+    "language": "中文",
+    "note": "＠備註:第一次及加退選前缺課者，請勿選修。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "044027",
+    "name": "勞資關係概論",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "勞工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131"
+    ]
+  },
+  {
+    "code": "044029",
+    "name": "勞動與社會",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "勞工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1131"
+    ]
+  },
+  {
+    "code": "044046",
+    "name": "自我．身體．文化",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "台史所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "044049",
+    "name": "電影與國際關係",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "國關通",
+    "language": "中文",
+    "note": "＠備註:第一堂未到課，請於選課期間自行退選，未退選者，該科成績以零分計，本課只接受現場加簽。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142"
+    ]
+  },
+  {
+    "code": "044051",
+    "name": "美國運動史",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "歷史系",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1142"
+    ]
+  },
+  {
+    "code": "044060",
+    "name": "東南亞社會與人文",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "東亞所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1142"
+    ]
+  },
+  {
+    "code": "044075",
+    "name": "東南亞發展與治理",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "東亞所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "044076",
+    "name": "同志生命美學",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "社工所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "044084",
+    "name": "動物與人類社會",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會、自然)",
+    "department": "台史所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "044085",
+    "name": "性別與文學理論入門",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "台文所",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "044095",
+    "name": "西方眼中的中國與臺灣",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "歷史系",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131"
+    ]
+  },
+  {
+    "code": "044101",
+    "name": "無所不在的人工智慧",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "資訊)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、資訊)",
+    "department": "圖檔所",
+    "language": "中文",
+    "note": "＠備註:修過原自然領域相同課程者勿重複修習。",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "044102",
+    "name": "生活中的資訊資源與應用",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會",
+      "資訊)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會、資訊)",
+    "department": "圖檔所",
+    "language": "中文",
+    "note": "＠備註:修過原自然領域相同課程者勿重複修習；地政學系土地測量與資訊組免修資訊通識領域，若有修習將強制退選。",
+    "semesters": [
+      "1122",
+      "1151"
+    ]
+  },
+  {
+    "code": "044104",
+    "name": "窺探科技中的語言應用",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "資訊)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、資訊)",
+    "department": "語言所",
+    "language": "中文",
+    "note": "＠備註:78上課，E為討論課；需自備筆電",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "044107",
+    "name": "大局：紛擾時局背後的地理，貿易與政治成因",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:授課教師: 司徒文老師 /英文授課",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "044108",
+    "name": "移民與文化的十個關鍵字",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課/創國學生修習不計入通識學分。",
+    "semesters": [
+      "1121",
+      "1131"
+    ]
+  },
+  {
+    "code": "044110",
+    "name": "國際永續發展專題",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "國發所",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "044112",
+    "name": "園藝與生活",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、自然)",
+    "department": "創國學院",
+    "language": "中文",
+    "note": "＠備註:本課程採非同步遠距授課/授課教師為中興大學園藝學系林慧玲教授",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "044114",
+    "name": "那些動物教我的事",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、自然)",
+    "department": "神科所",
+    "language": "中文",
+    "note": "＠備註:實際授課時間為15:30-17:20；選修者第一堂課必須出席",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "044115",
+    "name": "語言與認知神經科學概論",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、自然)",
+    "department": "語言所",
+    "language": "中文",
+    "note": "＠備註:78上課，E為討論課；此課程與「語言與認知神經科學」內容相同，不建議重複修習",
+    "semesters": [
+      "1121",
+      "1131",
+      "1132",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "044116",
+    "name": "政治中的人文主義",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "政治系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131"
+    ]
+  },
+  {
+    "code": "044117",
+    "name": "台灣近現代社會文化史",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "台史所",
+    "language": "中文",
+    "note": "＠備註:台史所台灣與近代世界學程曾開設「台灣近代社會文化史」之相似課程，請同學勿重複修習。",
+    "semesters": [
+      "1121",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "044118",
+    "name": "抵抗！理論和實踐",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "044119",
+    "name": "故事如何塑造法律",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課",
+    "semesters": [
+      "1122",
+      "1132"
+    ]
+  },
+  {
+    "code": "044120",
+    "name": "氣候變遷對社會韌性的挑戰",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、自然)",
+    "department": "創國學院",
+    "language": "英文",
+    "note": "＠備註:英文授課",
+    "semesters": [
+      "1132",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "044121",
+    "name": "創新媒體與創意",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "廣電系",
+    "language": "中文",
+    "note": "＠備註:「曾修畢廣電系大四群修『影音媒體創新與互動科技』者，請勿修習」",
+    "semesters": [
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "044122",
+    "name": "健康與媒體：溝通、敘事與實作",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、自然)",
+    "department": "傳播學",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "044123",
+    "name": "數位文明：科技、倫理與人文思辨",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "資訊)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、資訊)",
+    "department": "經濟系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "044124",
+    "name": "人文社會的空間視野：地理資訊系統的跨域應用",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "自然",
+      "資訊)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、自然、資訊)",
+    "department": "公行系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "044M01",
+    "name": "東協的整合與發展",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "東南亞語系",
+    "language": "英文",
+    "note": "＠備註:預計上課時間為9/15至11/17，每週五13:10-15:00，共計9次課程，18小時。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "045019",
+    "name": "新生專題：自學力",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "民族系",
+    "language": "中文",
+    "note": "＠備註:限大一選修",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "045023",
+    "name": "國小學生課後關懷與輔導",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "企管系",
+    "language": "中文",
+    "note": "＠備註:課後關懷輔導時間另行安排。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "045024",
+    "name": "圖書館實務及創意管理",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "圖檔所",
+    "language": "中文",
+    "note": "＠備註:修課同學第一堂課請務必準時出席，之後實際服務時間與地點原則依志願分配而定。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "045025",
+    "name": "動物權：理論與實踐",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "歐文學系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "045034",
+    "name": "自主學習專題：機率與理則學在紙牌遊戲上的進階應用",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "045038",
+    "name": "自主學習專題：大學新創行動家",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "045040",
+    "name": "自主學習專題：自由軟體GIMP影像編修與應用",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "045042",
+    "name": "自主學習專題：大學新創行動家Ⅱ",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "045044",
+    "name": "自主學習專題：聲音自媒體應用與創作",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "045045",
+    "name": "自主學習專題：自由軟體Inkscape圖像創作與應用",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132"
+    ]
+  },
+  {
+    "code": "045048",
+    "name": "自主學習專題：行動中的思索：大學前進社區課程",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121"
+    ]
+  },
+  {
+    "code": "045049",
+    "name": "聲音自媒體應用與創作",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:此課程原為「自主學習專題：聲音自媒體應用與創作」（課號：045044001），曾修習過的同學請勿重複選修。",
+    "semesters": [
+      "1122",
+      "1131",
+      "1132"
+    ]
+  },
+  {
+    "code": "045050",
+    "name": "自主學習專題：機率與理則學在紙牌（橋牌）遊戲上的應用",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:此課程原為「自主學習專題：機率論與理則學在紙牌遊戲上的進階應用」（課號：045034001），曾修習過的同學請勿重複選修。",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "045051",
+    "name": "自主學習專題：築屋竹屋—原住民族傳統建築實作與文化學習",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "045052",
+    "name": "自主學習專題：大文山文化歷史與田野調查",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "045053",
+    "name": "自主學習專題：人文茶學的理論與實踐",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122"
+    ]
+  },
+  {
+    "code": "045054",
+    "name": "自主學習專題：橋牌運動中的機率與理則學",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:若修過自主學習專題：機率與理則學在紙牌（橋牌）遊戲上的應用（課號：045050001)請勿選課 ，以免重複修課。",
+    "semesters": [
+      "1131",
+      "1132"
+    ]
+  },
+  {
+    "code": "045055",
+    "name": "自主學習專題：Stand-Up Comedy 單口喜劇創作與表達",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:此自主學習書院通識課程是由兩位校外業師輪流實際授課。",
+    "semesters": [
+      "1131",
+      "1151"
+    ]
+  },
+  {
+    "code": "045056",
+    "name": "自主學習專題：宜居校園－基礎建設與營繕原理",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:課程內容含居家水電修繕基礎技能，上課方式及時間地點請詳閱教學大綱。",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "045057",
+    "name": "自主學習專題：人文茶學概論－基礎感官品評",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:若曾修習自主學習專題：人文茶學的理論與實踐（課號：045053001）的同學請勿選課，以免重複修習。",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "045058",
+    "name": "自主學習專題：人文茶學概論－基礎感官品評實作",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "045059",
+    "name": "自主學習專題：Tminun na Tayal 共享織識",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "045060",
+    "name": "自主學習專題：人文茶學概論－基礎製茶學",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1141"
+    ]
+  },
+  {
+    "code": "045061",
+    "name": "自主學習專題：人文茶學概論－基礎製茶學實作",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "045062",
+    "name": "自主實踐學習２",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "045063",
+    "name": "自主學習專題：3D建模與原型製作－從概念到創造",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "英文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141"
+    ]
+  },
+  {
+    "code": "045064",
+    "name": "自主實踐學習１－１",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "045065",
+    "name": "自主實踐學習１－２",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "書院通識"
+    ],
+    "raw_lmt_kind": "書院通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "046001",
+    "name": "程式設計概論",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "資訊學院",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "046003",
+    "name": "人工智慧與數位人文",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "語言所",
+    "language": "中文",
+    "note": "＠備註:請自行攜帶筆電至課堂上。欲加簽同學請第一堂課務必實體出席屈時抽籤決定（無須特別來信告知），大四以上有加簽優先權。",
+    "semesters": [
+      "1132"
+    ]
+  },
+  {
+    "code": "046004",
+    "name": "生活中的數學、邏輯與運算思維",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "應數系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1121",
+      "1131"
+    ]
+  },
+  {
+    "code": "046005",
+    "name": "程式設計應用專題",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "資訊學院",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1141",
+      "1142"
+    ]
+  },
+  {
+    "code": "046006",
+    "name": "計算思維與人工智慧",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "人智應學士",
+    "language": "中文",
+    "note": "＠備註:演習課在三FG",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "046007",
+    "name": "資通安全管理概論",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "資安碩",
+    "language": "中文",
+    "note": "＠備註:本課程排除已修習資訊安全領域專業課程學生",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "046008",
+    "name": "設計思維與軟體系統專案管理",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "人智應學士",
+    "language": "中文",
+    "note": "＠備註:修課同學需自備筆電",
+    "semesters": [
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "046009",
+    "name": "生成式人工智慧時代的生活紀實",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "人智應學士",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "046010",
+    "name": "生活中的未來語言：數學、Python與AI",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "應數系",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "090013",
+    "name": "健康管理專題講座",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:由臺北醫學大學公共衛生學系教授等師資群授課。上課簡報為全英文，請斟酌選課。",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "090014",
+    "name": "生物技術導論",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:臺北醫學大學生物化學暨細胞分子生物學科等師資授課。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090019",
+    "name": "風水、建築與環境",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為國立臺北藝術大學建築與文化資產研究所教授。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "090020",
+    "name": "認識中醫藥",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市立聯合醫院林森中醫昆明院區副院長兼中醫醫學部傷科主任。僅開放第一堂出席同學加簽，學生總人數不超過120位。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090025",
+    "name": "天氣與氣候",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為中央氣象局副主任。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132"
+    ]
+  },
+  {
+    "code": "090026",
+    "name": "探索海洋－從水岸到深海",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:由國立臺灣海洋大學教師群授課。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "090033",
+    "name": "野生動物保育行銷",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市立動物園保育研究中心副研究員。",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "090043",
+    "name": "壓力與情緒管理",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市立聯合醫院心身醫學科唐守志主治醫師。",
+    "semesters": [
+      "1122",
+      "1132"
+    ]
+  },
+  {
+    "code": "090044",
+    "name": "藥物使用與生活的關係",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市立聯合醫院成癮防治科主任。不加簽。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090060",
+    "name": "醫療與生活",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市立聯合醫院神經內科主任。不加簽。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090066",
+    "name": "看的方法（紀錄片）",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為紀錄片導演。視課程情況，下課時間會彈性在10:00-11:00之間。",
+    "semesters": [
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "090069",
+    "name": "視力保健與眼睛疾病",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為衛福部台北醫院眼科主任。第一次上課未出席者，請自動退選。",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "090088",
+    "name": "預防醫學與校園健康",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市聯合醫院家庭醫學科主任。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090101",
+    "name": "西歐歷史建築",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為國立臺北藝術大學建築與文化資產研究所教授。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090104",
+    "name": "長期照護與健康產業發展",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市立聯合醫院副總院長。僅同意大四學生加簽。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090106",
+    "name": "健康與生活",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺北市立聯合醫院副總院長。僅同意大四學生加簽。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090108",
+    "name": "關於藝術的話題",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為國立臺北藝術大學新媒體藝術學系講師。中文授課，外籍生請斟酌選課。開放加簽10位大四同學。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090109",
+    "name": "仰望星空探索宇宙",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為德國慕尼黑大學天文物理學博士。點名若超過三次未出席者，當學期分數以不及格計。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090111",
+    "name": "環境科學與環境保護",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為國防大學環境資訊及工程學系副教授。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090112",
+    "name": "自我探索與心理健康",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:不加簽。",
+    "semesters": [
+      "1122",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090113",
+    "name": "探索柯南的偵探世界",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會、自然)",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為臺灣警察專科學校刑事警察科副教授。第一次上課未出席者，請自動退選；大一及外籍生請斟酌選課。",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "090114",
+    "name": "數位轉型的智權與風險管理",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為安永管理顧問公司總經理。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090115",
+    "name": "資訊素養與倫理",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(自然",
+      "資訊)"
+    ],
+    "raw_lmt_kind": "跨領域(自然、資訊)",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為國立清華大學學習科學與科技研究所教授區國良老師。不加簽。授課方式為同步遠距授課、無固定教室，修課同學需自備筆電。",
+    "semesters": [
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "090116",
+    "name": "氣候變遷與永續旅遊",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為國立中興大學森林系柳婉郁教授。不加簽。本課程為非同步遠距授課、無固定教室，修課同學需自備筆電。期中、期末會有實體考試，考試場地另行通知。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141"
+    ]
+  },
+  {
+    "code": "090117",
+    "name": "食品安全與生活",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、自然)",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:本課程為台聯大經典通識課程，採聯合授課，請有興趣的同學第一次上課務必出席瞭解上課方式。不加簽。",
+    "semesters": [
+      "1121",
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "090118",
+    "name": "幸福學",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "教務處通識教育中心",
+    "language": "英文",
+    "note": "＠備註:教師為臺灣傅爾布萊特學術交流基金會(Fulbright Taiwan)執行長那原道博士。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090119",
+    "name": "三貓生態食農傳播實踐",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、自然)",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:第一次上課未出席者，請自動退選。本課程將安排校外夜間觀察生態場次，也有校外參訪行程，未必能準時下課，若對於課程時間在意能否準時下課者，請勿選擇本課程。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1132",
+      "1142"
+    ]
+  },
+  {
+    "code": "090120",
+    "name": "地方創生個案分析",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1122",
+      "1132"
+    ]
+  },
+  {
+    "code": "090121",
+    "name": "風土、生活與產業",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "090122",
+    "name": "醫學新知與尖端研究",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:由臺北榮民總醫院醫師群授課。無故缺席（沒有請假）達4堂課以上，學期成績不予通過。加簽原則請見於教學大綱的課程簡介欄。",
+    "semesters": [
+      "1122",
+      "1132"
+    ]
+  },
+  {
+    "code": "090123",
+    "name": "舞蹈鑑賞",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:教師為國立臺灣師範大學體育與運動科學系助理教授。",
+    "semesters": [
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090124",
+    "name": "表達性治療與自我探索",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:第一次上課未出席者，請自動退選。因使用中文授課，外籍生請斟酌選課。不加簽。",
+    "semesters": [
+      "1131"
+    ]
+  },
+  {
+    "code": "090125",
+    "name": "從空間認識藝術",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:本課程係暑期先修密集課程，因其特殊屬性，將依開課/選課日程表進行選課名單之分派，不開放加選。教師為國立臺北藝術大學新媒體藝術學系講師，上課時間為7/29至8/5週一至週五10:10-17:00。",
+    "semesters": [
+      "1131",
+      "1141",
+      "1151"
+    ]
+  },
+  {
+    "code": "090126",
+    "name": "聲音自媒體應用與創作",
+    "credits": 3,
+    "is_core": false,
+    "dimensions": [
+      "社會通識"
+    ],
+    "raw_lmt_kind": "社會通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:僅同意第一堂課出席同學加簽。此課程原為「自主學習專題：聲音自媒體應用與創作」（課號：045044001），曾修習過的同學請勿重複選修。",
+    "semesters": [
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "090127",
+    "name": "改變世界通識講座",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(人文",
+      "社會)"
+    ],
+    "raw_lmt_kind": "跨領域(人文、社會)",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:本課程1學分採隔週上課2小時，選課請注意是否第二小時會有衝堂情況。本學期共舉辦七場演講，選課前請詳閱教學大綱。",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "090128",
+    "name": "全球保育新趨勢：森林、生態與你",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "跨領域(社會",
+      "自然)"
+    ],
+    "raw_lmt_kind": "跨領域(社會、自然)",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:無",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "090129",
+    "name": "Inkscape向量繪圖與雲端開放資源應用",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "資訊通識"
+    ],
+    "raw_lmt_kind": "資訊通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:此課程原為「自主學習專題：自由軟體Inkscape圖像創作與應用」（課號：045045001），曾修習過的同學請勿重複選修。",
+    "semesters": [
+      "1142"
+    ]
+  },
+  {
+    "code": "090130",
+    "name": "當音樂遇上建築：藝術本質的跨界對話",
+    "credits": 1,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "教務處通識教育中心",
+    "language": "中文",
+    "note": "＠備註:本課程1學分採特定週次上課3小時，選課前請詳閱教學大綱並注意課程第二、三小時是否會有衝堂情況。教師為逢甲大學建築專業學院副教授。",
+    "semesters": [
+      "1151"
+    ]
+  },
+  {
+    "code": "993003",
+    "name": "音樂鑑賞",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "遠距通",
+    "language": "中文",
+    "note": "＠備註:上課時間為10:20~12:10(配合主播學校臺師大)，本課程為同步遠距教學人文通識課程，李娓娓老師授課。開放本校選課人數67人，欲加簽之同學請於第一堂課向助教登記，加退選後若有餘額將電話通知加簽。",
+    "semesters": [
+      "1121",
+      "1122"
+    ]
+  },
+  {
+    "code": "993015",
+    "name": "衛生保健",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "自然通識"
+    ],
+    "raw_lmt_kind": "自然通識",
+    "department": "遠距通",
+    "language": "中文",
+    "note": "＠備註:上課時間為13:20~15:10(配合主播學校台灣大學)，本課程為同步遠距教學自然通識課程，程劭儀、蔡兆勳老師授課。開放本校選課人數30人，選課餘額加簽以大四優先。",
+    "semesters": [
+      "1121",
+      "1122",
+      "1131",
+      "1132",
+      "1141",
+      "1142",
+      "1151"
+    ]
+  },
+  {
+    "code": "993031",
+    "name": "戲劇音樂：人性",
+    "credits": 2,
+    "is_core": false,
+    "dimensions": [
+      "人文通識"
+    ],
+    "raw_lmt_kind": "人文通識",
+    "department": "遠距通",
+    "language": "中文",
+    "note": "＠備註:本課程為同步遠距教學收播人文通識課程，由陽明交通大學林伶美老師授課。開放本校選課人數10人。",
+    "semesters": [
+      "1142"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "effective_year": 109,
+  "total_cap": 28,
+  "core_min_count": 2,
+  "core_eligible_domains": ["人文通識", "社會通識", "自然通識"],
+  "pe_required": 4,
+  "domains": {
+    "中文通識": { "short": "中文", "min": 3, "max": 6 },
+    "外文通識": { "short": "外文", "min": 6, "max": 6 },
+    "人文通識": { "short": "人文", "min": 3, "max": 7 },
+    "社會通識": { "short": "社會", "min": 3, "max": 7 },
+    "自然通識": { "short": "自然", "min": 3, "max": 7 },
+    "資訊通識": { "short": "資訊", "min": 2, "max": 3 },
+    "書院通識": { "short": "書院", "min": 0, "max": 3 }
+  },
+  "info_exempt_keywords": [
+    "統計",
+    "資訊管理",
+    "土地測量與資訊",
+    "應用數學",
+    "資訊科學"
+  ]
+}

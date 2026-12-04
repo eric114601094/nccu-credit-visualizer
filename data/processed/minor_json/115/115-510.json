@@ -1,0 +1,405 @@
+{
+  "year": "115",
+  "department": "東南亞語文學系",
+  "file": "115/115-510.pdf",
+  "source_url": "https://aca.nccu.edu.tw/download/minor/115/115-510.pdf",
+  "min_credits": 20,
+  "course_count": 16,
+  "courses": [
+    {
+      "name": "初級越語 / Basic Vietnamese",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "初級越語語法 / Basic Vietnamese Grammar",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "越南文化與社會 / Vietnamese Culture and Society",
+      "credits": "2",
+      "type": "必",
+      "substitute": ""
+    },
+    {
+      "name": "中級越語 / Intermediate Vietnamese",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "本學程開設之必、群、選 / 修科目 / Free Elective from SEALC",
+      "credits": "6",
+      "type": "選",
+      "substitute": ""
+    },
+    {
+      "name": "初級泰語 / Basic Thai",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "初級泰語語法與寫作 / Basic Thai Grammar and / Composition",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "泰國文化與社會 / Thai Culture and Society",
+      "credits": "2",
+      "type": "必",
+      "substitute": ""
+    },
+    {
+      "name": "中級泰語 / Intermediate Thai",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "本學程開設之必、群、選 / 修科目 / Free Elective from SEALC",
+      "credits": "6",
+      "type": "選",
+      "substitute": ""
+    },
+    {
+      "name": "初級印尼語 / Basic Indonesian",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "初級印尼語語法與寫作 / Basic Indonesian Grammar and / Writing",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "印尼文化與社會 / Indonesian Culture and Society",
+      "credits": "2",
+      "type": "必",
+      "substitute": ""
+    },
+    {
+      "name": "中級印尼語 / Intermediate Indonesian",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "中級印尼語語法與寫作 / Intermediate Indonesian Grammar / and Writing",
+      "credits": "4",
+      "type": "必",
+      "substitute": "學年課"
+    },
+    {
+      "name": "本學程開設之必、群、選 / 修科目 / Free Elective from SEALC",
+      "credits": "6",
+      "type": "選",
+      "substitute": ""
+    }
+  ],
+  "table_count": 3,
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "科目名稱 / Course Title",
+          "學分 / Credits",
+          "修 / 別",
+          "開課 / 狀態",
+          "",
+          "抵免科目/學分 / （可替代科目）",
+          "先修科目/ / 學分 / Prerequisite",
+          "備註"
+        ],
+        [
+          "",
+          "",
+          "",
+          "另行 / 開課",
+          "隨系 / 附修",
+          "",
+          "",
+          ""
+        ],
+        [
+          "初級越語 / Basic Vietnamese",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          "學年課"
+        ],
+        [
+          "初級越語語法 / Basic Vietnamese Grammar",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          "學年課"
+        ],
+        [
+          "越南文化與社會 / Vietnamese Culture and Society",
+          "2",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "中級越語 / Intermediate Vietnamese",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "初級越語 / 初級越語語法",
+          "學年課"
+        ],
+        [
+          "本學程開設之必、群、選 / 修科目 / Free Elective from SEALC",
+          "6",
+          "選",
+          "",
+          "ˇ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "應修總學分：20",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "修課特別規定： / Regulations: / 1. 全學年課程須修滿始採計學分。 / Full-year courses must be completed to be counted. / 2. 課程皆為隨系附修，原則上不予採計本學程第二東南亞語言類及大學外文科目。 / All courses are affiliated to major courses, and in principle, credits for the Second Southeast Asian Languages and / College Foreign Language courses will not be counted. / 3. 通過國際越南語認證(iVPT) B2級以上或具備同級越語能力者，經本系認定，得免修初級 / 越語、初級越語語法，惟仍須自本系開設之必、群、選修科目中其補足8學分。 / Those who pass the International Vietnamese Proficiency Test (iVPT) at B2 level or possess equivalent Vietnamese / language skills, as recognized by this program, may be exempt from taking Basic Vietnamese and Basic Vietnamese / Grammar. However, they must still make up 8 credits from the required, partially required, and elective courses / offered by the department.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "科目名稱 / Course Title",
+          "學分 / Credits",
+          "修 / 別",
+          "開課 / 狀態",
+          "",
+          "抵免科目/學分 / （可替代科目）",
+          "先修科目/ / 學分 / Prerequisite",
+          "備註"
+        ],
+        [
+          "",
+          "",
+          "",
+          "另行 / 開課",
+          "隨系 / 附修",
+          "",
+          "",
+          ""
+        ],
+        [
+          "初級泰語 / Basic Thai",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          "學年課"
+        ],
+        [
+          "初級泰語語法與寫作 / Basic Thai Grammar and / Composition",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          "學年課"
+        ],
+        [
+          "泰國文化與社會 / Thai Culture and Society",
+          "2",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "中級泰語 / Intermediate Thai",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "初級泰語",
+          "學年課"
+        ],
+        [
+          "本學程開設之必、群、選 / 修科目 / Free Elective from SEALC",
+          "6",
+          "選",
+          "",
+          "ˇ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "應修總學分：20",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "修課特別規定： / Regulations: / 1. 全學年課程須修滿始採計學分。 / Full-year courses must be completed to be counted. / 2. 課程皆為隨系附修，原則上不予採計本學程第二東南亞語言類及大學外文科目。 / All courses are affiliated to major courses, and in principle, credits for the Second Southeast Asian Languages and / College Foreign Language courses will not be counted. / 3. 通過CU-TFL泰語能力檢定B2級以上或具備同級泰語能力者，經本系認定，得免修初級 / 泰語、初級泰語語法與寫作，惟仍須自本系開設之必、群、選修科目中其補足8學分。 / Those who pass the Chulalongkorn University Proficiency Test of Thai as a Foreign Language (CU-TFL) at B2 / level or possess equivalent Thai language skills, as recognized by the department, may be exempt from taking / ‘Basic Thai’ and ‘Basic Thai Grammar and Composition’. However, they must still make up 8 credits from the / required, partially required, and elective courses offered by the department.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "科目名稱 / Course Title",
+          "學分 / Credits",
+          "修 / 別",
+          "開課 / 狀態",
+          "",
+          "抵免科目/學分 / （可替代科目）",
+          "先修科目/ / 學分 / Prerequisite",
+          "備註"
+        ],
+        [
+          "",
+          "",
+          "",
+          "另行 / 開課",
+          "隨系 / 附修",
+          "",
+          "",
+          ""
+        ],
+        [
+          "初級印尼語 / Basic Indonesian",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          "學年課"
+        ],
+        [
+          "初級印尼語語法與寫作 / Basic Indonesian Grammar and / Writing",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          "學年課"
+        ],
+        [
+          "印尼文化與社會 / Indonesian Culture and Society",
+          "2",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "中級印尼語 / Intermediate Indonesian",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "初級印尼語",
+          "學年課"
+        ],
+        [
+          "中級印尼語語法與寫作 / Intermediate Indonesian Grammar / and Writing",
+          "4",
+          "必",
+          "",
+          "ˇ",
+          "",
+          "初級印尼語 / 語法與寫作",
+          "學年課"
+        ],
+        [
+          "本學程開設之必、群、選 / 修科目 / Free Elective from SEALC",
+          "6",
+          "選",
+          "",
+          "ˇ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "應修總學分：24",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "修課特別規定： / Regulations: / 1. 全學年課程須修滿始採計學分。 / Full-year courses must be completed to be counted. / 2. 課程皆為隨系附修，原則上不予採計本學程第二東南亞語言類及大學外文科目。 / All courses are affiliated to major courses, and in principle, credits for the Second Southeast Asian Languages and / College Foreign Language courses will not be counted. / 3. 通過UBI-PA印尼語文能力檢定B1級以上或具備同級印尼語能力者，經本系認定，得免 / 修初級印尼語、初級印尼語語法與寫作，惟仍須自本系開設之必、群、選修科目中其補 / 足8學分。 / Those who pass the Uji Bahasa Indonesia bagi Penutur Asing (UBI-PA) at B1 level or possess equivalent / Indonesian language skills, as recognized by this program, may be exempt from taking ‘Basic Indonesian’ and / ‘Basic Indonesian Grammar and Writing’. However, they must still make up 8 credits from the required, partially / required, and elective courses offered by the department.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "東南亞語文學系【越文組】輔系科目表\nRequired Courses for Minor in Vietnamese Section,\nDepartment of Southeast Asian Languages and Cultures\n〔適用對象：核准為自 115 學年度起修讀之輔系生〕\n開課\n先修科目/\n科目名稱 學分 修 狀態 抵免科目/學分\n備註\n學分\nCourse Title Credits 別 另行 隨系 （可替代科目）\nPrerequisite\n開課 附修\n初級越語 學年課\n4 必 ˇ\nBasic Vietnamese\n初級越語語法 學年課\n4 必 ˇ\nBasic Vietnamese Grammar\n越南文化與社會\n2 必 ˇ\nVietnamese Culture and Society\n中級越語 初級越語 學年課\n4 必 ˇ\nIntermediate Vietnamese 初級越語語法\n本學程開設之必、群、選\n修科目 6 選 ˇ\nFree Elective from SEALC\n應修總學分：20\n修課特別規定：\nRegulations:\n1. 全學年課程須修滿始採計學分。\nFull-year courses must be completed to be counted.\n2. 課程皆為隨系附修，原則上不予採計本學程第二東南亞語言類及大學外文科目。\nAll courses are affiliated to major courses, and in principle, credits for the Second Southeast Asian Languages and\nCollege Foreign Language courses will not be counted.\n3. 通過國際越南語認證(iVPT) B2級以上或具備同級越語能力者，經本系認定，得免修初級\n越語、初級越語語法，惟仍須自本系開設之必、群、選修科目中其補足8學分。\nThose who pass the International Vietnamese Proficiency Test (iVPT) at B2 level or possess equivalent Vietnamese\nlanguage skills, as recognized by this program, may be exempt from taking Basic Vietnamese and Basic Vietnamese\nGrammar. However, they must still make up 8 credits from the required, partially required, and elective courses\noffered by the department.\n聯絡電話： 62745\n\n東南亞語文學系【泰文組】輔系科目表\nRequired Courses for Minor in Thai Section,\nDepartment of Southeast Asian Languages and Cultures\n〔適用對象：核准為自 115 學年度起修讀之輔系生〕\n開課\n先修科目/\n科目名稱 學分 修 狀態 抵免科目/學分\n備註\n學分\nCourse Title Credits 別 另行 隨系 （可替代科目）\nPrerequisite\n開課 附修\n初級泰語 學年課\n4 必 ˇ\nBasic Thai\n初級泰語語法與寫作 學年課\n4 必 ˇ\nBasic Thai Grammar and\nComposition\n泰國文化與社會\n2 必 ˇ\nThai Culture and Society\n中級泰語 初級泰語 學年課\n4 必 ˇ\nIntermediate Thai\n本學程開設之必、群、選\n修科目 6 選 ˇ\nFree Elective from SEALC\n應修總學分：20\n修課特別規定：\nRegulations:\n1. 全學年課程須修滿始採計學分。\nFull-year courses must be completed to be counted.\n2. 課程皆為隨系附修，原則上不予採計本學程第二東南亞語言類及大學外文科目。\nAll courses are affiliated to major courses, and in principle, credits for the Second Southeast Asian Languages and\nCollege Foreign Language courses will not be counted.\n3. 通過CU-TFL泰語能力檢定B2級以上或具備同級泰語能力者，經本系認定，得免修初級\n泰語、初級泰語語法與寫作，惟仍須自本系開設之必、群、選修科目中其補足8學分。\nThose who pass the Chulalongkorn University Proficiency Test of Thai as a Foreign Language (CU-TFL) at B2\nlevel or possess equivalent Thai language skills, as recognized by the department, may be exempt from taking\n‘Basic Thai’ and ‘Basic Thai Grammar and Composition’. However, they must still make up 8 credits from the\nrequired, partially required, and elective courses offered by the department.\n聯絡電話： 62745\n\n東南亞語文學系【印尼文組】輔系科目表\nRequired Courses for Minor in Indonesian Section,\nDepartment of Southeast Asian Languages and Cultures\n〔適用對象：核准為自 115 學年度起修讀之輔系生〕\n開課\n先修科目/\n科目名稱 學分 修 狀態 抵免科目/學分\n備註\n學分\nCourse Title Credits 別 另行 隨系 （可替代科目）\nPrerequisite\n開課 附修\n初級印尼語 學年課\n4 必 ˇ\nBasic Indonesian\n初級印尼語語法與寫作 學年課\n4 必 ˇ\nBasic Indonesian Grammar and\nWriting\n印尼文化與社會\n2 必 ˇ\nIndonesian Culture and Society\n中級印尼語 初級印尼語 學年課\n4 必 ˇ\nIntermediate Indonesian\n中級印尼語語法與寫作 初級印尼語 學年課\n4 必 ˇ\nIntermediate Indonesian Grammar 語法與寫作\nand Writing\n本學程開設之必、群、選\n修科目 6 選 ˇ\nFree Elective from SEALC\n應修總學分：24\n修課特別規定：\nRegulations:\n1. 全學年課程須修滿始採計學分。\nFull-year courses must be completed to be counted.\n2. 課程皆為隨系附修，原則上不予採計本學程第二東南亞語言類及大學外文科目。\nAll courses are affiliated to major courses, and in principle, credits for the Second Southeast Asian Languages and\nCollege Foreign Language courses will not be counted.\n3. 通過UBI-PA印尼語文能力檢定B1級以上或具備同級印尼語能力者，經本系認定，得免\n修初級印尼語、初級印尼語語法與寫作，惟仍須自本系開設之必、群、選修科目中其補\n足8學分。\nThose who pass the Uji Bahasa Indonesia bagi Penutur Asing (UBI-PA) at B1 level or possess equivalent\nIndonesian language skills, as recognized by this program, may be exempt from taking ‘Basic Indonesian’ and\n‘Basic Indonesian Grammar and Writing’. However, they must still make up 8 credits from the required, partially\nrequired, and elective courses offered by the department.\n聯絡電話： 62745"
+}

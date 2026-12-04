@@ -1,0 +1,101 @@
+{
+  "title": "傳播學院大一大二不分系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "111",
+    "gopnum": "",
+    "depnum": "405"
+  },
+  "required_credits": 18.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 傳播學院大一大二不分系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝111學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 基礎影音製作 必修 3 1 ｖ ｖ 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 單學期課程 靜態影像設計 必修 3 1 ｖ ｖ 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 單學期課程 傳播概論 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 資料分析基礎與策略 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 傳播與社會 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 傳播與當代思潮 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 規定必修：    18    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： ※本院學士班自103學年度起採大一大二不分系招生。入學學生大一大二不分系修課，於大三第一學期開學前依本院之規定進入新聞系、廣告系、廣播電視學系所主導之專業主修或實驗學程。 ※本院學生除修習上表所列之本院共同必修科目（18學分）之外，並需依本校「通識教育課程實施準則」之規定修習通識課程。學生畢業前須修畢校、院共同必修，另至少修習一專業主修（或實驗學程），其餘學分開放自由選修。最低畢業學分為128學分。 ※全民國防教育軍事訓練和體育選修課不列入畢業總學分。 ※群修條件說明:無 辦公室電話： 67078 觀看其他系必修科目表 ",
+  "course_count": 6,
+  "courses": [
+    {
+      "name": "基礎影音製作",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "單學期課程"
+    },
+    {
+      "name": "靜態影像設計",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "單學期課程"
+    },
+    {
+      "name": "傳播概論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "資料分析基礎與策略",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "傳播與社會",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "傳播與當代思潮",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    }
+  ]
+}

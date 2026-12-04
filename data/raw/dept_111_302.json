@@ -1,0 +1,289 @@
+{
+  "title": "金融學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "111",
+    "gopnum": "",
+    "depnum": "302"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 金融學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝111學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 微積分甲 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 無 不限 無 無 經濟學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 00021957 需為本系開課 00021957 無 初級會計學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 統計學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 無 初級會計學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 先修初級會計學(一) 統計學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 無 財務管理 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 00034709 需為本系開課 00034709 無 貨幣銀行學 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 30203402 需為本系開課 30203402 先修經濟學 投資學 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 00035103 需為本系開課 00035103 無 商事法 必修 2 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 社會責任與倫理 必修 1 1 無 無 無 無 ｖ ｖ 無 無 需為本院開課 無 需為本院開課 無 無 衍生性商品 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 30203300 需為本系開課 30203300 先修財務管理與投資學 國際金融 必修 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 30203700 需為本系開課 30203700 先修財務管理 銀行經營管理 必修 3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 30201800 需為本系開課 30201800 無 個體經濟學 群A 3 1 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 先修經濟學，二選一 總體經濟學 群A 3 1 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 先修經濟學，二選一 金融法規 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 30203201 需為本系開課 30203201 三選一 金融機構管理 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 30204400 需為本系開課 30204400 三選一 貨幣理論與政策 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 30204300 需為本系開課 30204300 先修貨幣銀行學，三選一 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：先修經濟學，二選一 群B：三選一 修課特殊規定： 1.必修科目須修習本系或本系老師所開之課程不得至外系修習，特殊情形無法於本系修習或本系老師所開設之必修課程者，須經主任簽名同意後，方可至他系修習他系或他系老師所開之相同課名與學分數之課程作為代替。 2.體育「選修」課可列入畢業學分，但最多只承認兩學分。 3.「選修」全民國防教育軍事訓練課程不列入畢業學分。 4.必(群)修科目單學期課程，修習全學年上學期科目學分數逾規定上限時，依本表所訂該科目學分數採計學分，修習該科目下學期課程亦計入本系選修學分計算。 辦公室電話： 87142 觀看其他系必修科目表 ",
+  "course_count": 19,
+  "courses": [
+    {
+      "name": "微積分甲",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "經濟學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "00021957",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "00021957",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "統計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "先修初級會計學(一)"
+    },
+    {
+      "name": "統計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "財務管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "00034709",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "00034709",
+      "note": "無"
+    },
+    {
+      "name": "貨幣銀行學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "30203402",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "30203402",
+      "note": "先修經濟學"
+    },
+    {
+      "name": "投資學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "00035103",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "00035103",
+      "note": "無"
+    },
+    {
+      "name": "商事法",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "社會責任與倫理",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "衍生性商品",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "30203300",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "30203300",
+      "note": "先修財務管理與投資學"
+    },
+    {
+      "name": "國際金融",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "30203700",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "30203700",
+      "note": "先修財務管理"
+    },
+    {
+      "name": "銀行經營管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "30201800",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "30201800",
+      "note": "無"
+    },
+    {
+      "name": "個體經濟學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "先修經濟學，二選一"
+    },
+    {
+      "name": "總體經濟學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "先修經濟學，二選一"
+    },
+    {
+      "name": "金融法規",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "30203201",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "30203201",
+      "note": "三選一"
+    },
+    {
+      "name": "金融機構管理",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "30204400",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "30204400",
+      "note": "三選一"
+    },
+    {
+      "name": "貨幣理論與政策",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "30204300",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "30204300",
+      "note": "先修貨幣銀行學，三選一"
+    }
+  ]
+}

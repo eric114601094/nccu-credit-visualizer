@@ -1,0 +1,228 @@
+{
+  "title": "斯拉夫語文學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "111",
+    "gopnum": "",
+    "depnum": "504"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 斯拉夫語文學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝111學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 初級俄語 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 無 需為本院開課 無 無 初級俄語會話 必修 4 2 ｖ ｖ 無 無 無 無 無 無 不限 無 需為本院開課 無 2小時1學分 初級俄語語法 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 無 需為本院開課 無 無 中級俄語 必修 6 2 無 無 ｖ ｖ 無 無 無 無 不限 無 需為本院開課 無 無 中級俄語會話 必修 4 2 無 無 ｖ ｖ 無 無 無 無 不限 無 需為本院開課 無 2小時1學分 中級俄語語法 必修 6 2 無 無 ｖ ｖ 無 無 無 無 不限 無 需為本院開課 無 無 進階俄語 必修 4 2 無 無 無 無 ｖ ｖ 無 無 不限 無 需為本院開課 無 無 進階俄語會話 必修 4 2 無 無 無 無 ｖ ｖ 無 無 不限 無 需為本院開課 無 2小時1學分 進階俄語語法 必修 4 2 無 無 無 無 ｖ ｖ 無 無 不限 無 需為本系開課 無 無 俄語寫作 必修 2 1 無 無 無 無 無 ｖ 無 無 不限 無 需為本院開課 無 無 俄國史 群A 3 1 無 無 ｖ 無 無 無 無 無 不限 無 需為本院開課 無 二選一 俄國文學史 群A 3 1 無 無 無 無 無 ｖ 無 無 不限 無 需為本院開課 無 二選一 波蘭國情概論 群B 2 1 無 無 無 無 無 無 無 無 不限 無 需為本院開課 無 三選一 俄羅斯概論 群B 2 1 無 無 無 無 無 無 無 無 不限 無 需為本院開課 無 三選一 捷克國情概論 群B 2 1 無 無 無 無 無 無 無 無 不限 無 需為本院開課 無 三選一 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：二選一 群B：三選一 修課特殊規定： 1.一、二年級必修科目由系辦公室分組上課；三年級必修科目由學生依各組人數限制自行選擇組別上課。 2.本系必修科目有擋修規定，如初級俄語不及格者，不得修習中級俄語，以此類推。 3.四年級同學前一學期學業成績總平均達八十分以上，可選修碩士班選修課。 4.體育選修課採計2學分為畢業學分，全民國防教育軍事訓練不採計為畢業學分。 5.多修習之群修科目可視為本系選修。 6.學生可修習「斯拉夫語文學程」之「捷克語組」或「波蘭語組」，所修學分可採計為畢業學分，修畢學程應修學分可取得學程證書。 7.會話課為2小時l學分。 辦公室電話： 63753 觀看其他系必修科目表 ",
+  "course_count": 15,
+  "courses": [
+    {
+      "name": "初級俄語",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "初級俄語會話",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "2小時1學分"
+    },
+    {
+      "name": "初級俄語語法",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中級俄語",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中級俄語會話",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "2小時1學分"
+    },
+    {
+      "name": "中級俄語語法",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "進階俄語",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "進階俄語會話",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "2小時1學分"
+    },
+    {
+      "name": "進階俄語語法",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "俄語寫作",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "俄國史",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "二選一"
+    },
+    {
+      "name": "俄國文學史",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "二選一"
+    },
+    {
+      "name": "波蘭國情概論",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "三選一"
+    },
+    {
+      "name": "俄羅斯概論",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "三選一"
+    },
+    {
+      "name": "捷克國情概論",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "三選一"
+    }
+  ]
+}

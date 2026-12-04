@@ -1,0 +1,178 @@
+{
+  "title": "土耳其語文學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "112",
+    "gopnum": "",
+    "depnum": "508"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 土耳其語文學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝112學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 土耳其語視聽與會話（一） 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 大一土耳其語 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 土耳其通論 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 土耳其語視聽與會話（二） 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 大二土耳其語 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 土耳其文學概論 必修 2 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 土耳其文史專題 必修 6 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 無 土耳其語視聽與會話（三） 必修 4 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 無 土耳其語語法與寫作 必修 4 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 無 土耳其語視聽與會話（四） 必修 4 2 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 無 土耳其語翻譯 必修 4 2 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 無 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 1.土耳其語視聽與會話(一)(二)採雙班教學。 2.全民國防教育軍事訓練及體育選修課至多各採計2學分為畢業學分。 辦公室電話： 62312 觀看其他系必修科目表 ",
+  "course_count": 11,
+  "courses": [
+    {
+      "name": "土耳其語視聽與會話（一）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "大一土耳其語",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其通論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其語視聽與會話（二）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "大二土耳其語",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其文學概論",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其文史專題",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其語視聽與會話（三）",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其語語法與寫作",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其語視聽與會話（四）",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "土耳其語翻譯",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "title": "數位內容與科技學士學位學程",
+  "params": {
+    "gdetpe": "1",
+    "yy": "114",
+    "gopnum": "",
+    "depnum": "781"
+  },
+  "required_credits": 45.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 數位內容與科技學士學位學程\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝114學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 設計思維 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本院開課 無 專業必修 數位內容與科技導論 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 專業必修 專案實作Ｃ 必修 3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本院開課 無 專業必修 專案實作Ｄ 必修 3 1 無 無 無 無 無 無 無 ｖ 需為本系開課 無 需為本院開課 無 專業必修 互動裝置設計 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 影像後製與特效 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 文化創意加值 群A 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 美學概論 群A 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 基礎動畫設計 群A 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 機器人與AI互動專題：理論與研究 群A 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 人機互動設計 群A 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 人機介面 群A 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 動態圖像設計 群A 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 電腦中介傳播專題 群A 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 機器人與AI互動設計 群A 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 進階使用者經驗設計 群A 3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本院開課 無 進階群修(群A)至少6學分 人工智慧與數位內容 群B 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 多媒體網路 群B 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 區塊鏈應用 群B 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 Web程式設計 群B 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 遊戲引擎應用開發 群B 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 電腦繪圖生成藝術 群B 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 3D遊戲程式設計 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 JavaScript應用程式設計 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 人機互動 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 軟體工程概論 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 資料庫應用 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 資訊安全 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 行動平台應用程式開發 群B 3 1 無 無 無 無 無 ｖ 無 無 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 進階遊戲引擎應用開發 群B 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 進階群修(群B)至少6學分 電腦動畫 群B 3 1 無 無 無 無 無 ｖ 無 無 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 互動科技研究討論 群B 3 1 無 無 無 無 無 無 無 ｖ 需為本院開課 無 需為本院開課 無 進階群修(群B)至少6學分 規定必修：    45    學分 取得本學程雙主修學位最低學分數：45學分 群修條件說明: 群A：內容與設計類，至少6學分 群B：科技與應用類，至少6學分 群A及群B合計至少33學分 修課特殊規定： 一、取得本學程雙主修學位最低學分數為 45 學分，其中包含： （一）專業必修：12 學分。專案實作C與D為一年連貫課程。 （二）進階群修：至少33學分 群A：內容與設計類，至少6學分 群B：科技與應用類，至少6學分 二、學生因修習性質相近之課程得申請抵免或替代學分認定，兩者合計至多9學分。相關抵免原則依本校學生抵免學分辦法辦理。 三、專案申請以本學程為主修學系畢業之相關規定： （一）法源依據：本校學士班學生修讀雙主修、輔系辦法第十條第二項規定，學生修讀雙主修於應屆畢業當學期，如已修畢雙主修科目學分及符合該學系畢業條件並取得原學系輔系資格者，得專案申請以雙主修學系畢業，申請期限依校定申請放棄雙主修或輔系日程辦理。 （二）本學程最低畢業總學分數為128學分，須包含以下學分： 1.校定共同必修32學分：含通識課程28學分、體育必修課4學分。（超修之通識學分數不計入畢業學分） 2.專業必修12學分。（專案實作C與D為一年連貫課程） 3.進階群修至少33學分：含群A「內容與設計類」及群B「科技與應用類」，各至少6學分。 4.選修51學分：可任選本學程或外系學分。 5.全民國防教育軍事訓練及體育選修課不採計為畢業學分。 （三）成績排名及成績優良獎勵說明： 1.畢業當學期排名及畢業排名依本校學生成績作業要點第六點規定辦理，如畢業當學期本學程僅1名畢業生，則僅以1人進行排名，其畢業當學期及畢業排名均為1/1（百分比為100％），並依畢業生人數類推，學校不另於排名證書說明。 2.以本學程為主修學系畢業者，畢業當學期排名人數未達10人，依據本校學士班學生學業成績優良獎勵辦法規定，將不予授獎。 （四）本規定溯及適用目前在籍經核准自109學年度起修習本學程之學士班學生。 辦公室電話： 62274 觀看其他系必修科目表 ",
+  "course_count": 32,
+  "courses": [
+    {
+      "name": "設計思維",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "專業必修"
+    },
+    {
+      "name": "數位內容與科技導論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "專業必修"
+    },
+    {
+      "name": "專案實作Ｃ",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "專業必修"
+    },
+    {
+      "name": "專案實作Ｄ",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "專業必修"
+    },
+    {
+      "name": "互動裝置設計",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "影像後製與特效",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "文化創意加值",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "美學概論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "基礎動畫設計",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "機器人與AI互動專題：理論與研究",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "人機互動設計",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "人機介面",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "動態圖像設計",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "電腦中介傳播專題",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "機器人與AI互動設計",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "進階使用者經驗設計",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群A)至少6學分"
+    },
+    {
+      "name": "人工智慧與數位內容",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "多媒體網路",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "區塊鏈應用",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "Web程式設計",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "遊戲引擎應用開發",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "電腦繪圖生成藝術",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "3D遊戲程式設計",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "JavaScript應用程式設計",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "人機互動",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "軟體工程概論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "資料庫應用",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "資訊安全",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "行動平台應用程式開發",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "進階遊戲引擎應用開發",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "電腦動畫",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    },
+    {
+      "name": "互動科技研究討論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "進階群修(群B)至少6學分"
+    }
+  ]
+}

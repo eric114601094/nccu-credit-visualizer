@@ -1,0 +1,908 @@
+[
+  {
+    "year": "115",
+    "department": "中文系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-101.pdf",
+    "file": "115/115-101.pdf"
+  },
+  {
+    "year": "115",
+    "department": "歷史系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-103.pdf",
+    "file": "115/115-103.pdf"
+  },
+  {
+    "year": "115",
+    "department": "哲學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-104.pdf",
+    "file": "115/115-104.pdf"
+  },
+  {
+    "year": "115",
+    "department": "政治學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-202.pdf",
+    "file": "115/115-202.pdf"
+  },
+  {
+    "year": "115",
+    "department": "社會學系（115.11.17更新）",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-204.pdf",
+    "file": "115/115-204.pdf"
+  },
+  {
+    "year": "115",
+    "department": "財政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-205.pdf",
+    "file": "115/115-205.pdf"
+  },
+  {
+    "year": "115",
+    "department": "公共行政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-206.pdf",
+    "file": "115/115-206.pdf"
+  },
+  {
+    "year": "115",
+    "department": "地政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-207.pdf",
+    "file": "115/115-207.pdf"
+  },
+  {
+    "year": "115",
+    "department": "經濟學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-208.pdf",
+    "file": "115/115-208.pdf"
+  },
+  {
+    "year": "115",
+    "department": "民族學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-209.pdf",
+    "file": "115/115-209.pdf"
+  },
+  {
+    "year": "115",
+    "department": "國際經營與貿易學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-301.pdf",
+    "file": "115/115-301.pdf"
+  },
+  {
+    "year": "115",
+    "department": "金融學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-302.pdf",
+    "file": "115/115-302.pdf"
+  },
+  {
+    "year": "115",
+    "department": "會計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-303.pdf",
+    "file": "115/115-303.pdf"
+  },
+  {
+    "year": "115",
+    "department": "統計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-304.pdf",
+    "file": "115/115-304.pdf"
+  },
+  {
+    "year": "115",
+    "department": "資訊管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-306.pdf",
+    "file": "115/115-306.pdf"
+  },
+  {
+    "year": "115",
+    "department": "財務管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-307.pdf",
+    "file": "115/115-307.pdf"
+  },
+  {
+    "year": "115",
+    "department": "風險管理與保險學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-308.pdf",
+    "file": "115/115-308.pdf"
+  },
+  {
+    "year": "115",
+    "department": "企業管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-305.pdf",
+    "file": "115/115-305.pdf"
+  },
+  {
+    "year": "115",
+    "department": "新聞學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-401.pdf",
+    "file": "115/115-401.pdf"
+  },
+  {
+    "year": "115",
+    "department": "廣告學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-402.pdf",
+    "file": "115/115-402.pdf"
+  },
+  {
+    "year": "115",
+    "department": "廣電學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-403.pdf",
+    "file": "115/115-403.pdf"
+  },
+  {
+    "year": "115",
+    "department": "英國語文學系（115.09.29更新）",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-501.pdf",
+    "file": "115/115-501.pdf"
+  },
+  {
+    "year": "115",
+    "department": "斯拉夫語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-504.pdf",
+    "file": "115/115-504.pdf"
+  },
+  {
+    "year": "115",
+    "department": "112-504.pdf",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-504.pdf",
+    "file": "115/112-504.pdf"
+  },
+  {
+    "year": "115",
+    "department": "日本語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-506.pdf",
+    "file": "115/115-506.pdf"
+  },
+  {
+    "year": "115",
+    "department": "土耳其語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-508.pdf",
+    "file": "115/115-508.pdf"
+  },
+  {
+    "year": "115",
+    "department": "韓國語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-507.pdf",
+    "file": "115/115-507.pdf"
+  },
+  {
+    "year": "115",
+    "department": "阿拉伯語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-502.pdf",
+    "file": "115/115-502.pdf"
+  },
+  {
+    "year": "115",
+    "department": "歐洲語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-509.pdf",
+    "file": "115/115-509.pdf"
+  },
+  {
+    "year": "115",
+    "department": "東南亞語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-510.pdf",
+    "file": "115/115-510.pdf"
+  },
+  {
+    "year": "115",
+    "department": "法律系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-601.pdf",
+    "file": "115/115-601.pdf"
+  },
+  {
+    "year": "115",
+    "department": "應用數學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-701.pdf",
+    "file": "115/115-701.pdf"
+  },
+  {
+    "year": "115",
+    "department": "心理系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-702.pdf",
+    "file": "115/115-702.pdf"
+  },
+  {
+    "year": "115",
+    "department": "電子物理學士學位學程",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-782.pdf",
+    "file": "115/115-782.pdf"
+  },
+  {
+    "year": "115",
+    "department": "外交學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-203.pdf",
+    "file": "115/115-203.pdf"
+  },
+  {
+    "year": "115",
+    "department": "教育學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-102.pdf",
+    "file": "115/115-102.pdf"
+  },
+  {
+    "year": "115",
+    "department": "創新國際學院學士班",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-ZU1.pdf",
+    "file": "115/115-ZU1.pdf"
+  },
+  {
+    "year": "115",
+    "department": "資訊科學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/115/115-703.pdf",
+    "file": "115/115-703.pdf"
+  },
+  {
+    "year": "114",
+    "department": "中文系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-101.pdf",
+    "file": "114/114-101.pdf"
+  },
+  {
+    "year": "114",
+    "department": "歷史系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-103.pdf",
+    "file": "114/114-103.pdf"
+  },
+  {
+    "year": "114",
+    "department": "哲學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-104.pdf",
+    "file": "114/114-104.pdf"
+  },
+  {
+    "year": "114",
+    "department": "政治學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-202.pdf",
+    "file": "114/114-202.pdf"
+  },
+  {
+    "year": "114",
+    "department": "社會學系(115.11.17更新)",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-204.pdf",
+    "file": "114/114-204.pdf"
+  },
+  {
+    "year": "114",
+    "department": "財政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-205.pdf",
+    "file": "114/114-205.pdf"
+  },
+  {
+    "year": "114",
+    "department": "公共行政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-206.pdf",
+    "file": "114/114-206.pdf"
+  },
+  {
+    "year": "114",
+    "department": "地政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-207.pdf",
+    "file": "114/114-207.pdf"
+  },
+  {
+    "year": "114",
+    "department": "經濟學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-208.pdf",
+    "file": "114/114-208.pdf"
+  },
+  {
+    "year": "114",
+    "department": "民族學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-209.pdf",
+    "file": "114/114-209.pdf"
+  },
+  {
+    "year": "114",
+    "department": "國際經營與貿易學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-301.pdf",
+    "file": "114/114-301.pdf"
+  },
+  {
+    "year": "114",
+    "department": "金融學系（114.9.17更新）",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-302.pdf",
+    "file": "114/114-302.pdf"
+  },
+  {
+    "year": "114",
+    "department": "會計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-303.pdf",
+    "file": "114/114-303.pdf"
+  },
+  {
+    "year": "114",
+    "department": "統計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-304.pdf",
+    "file": "114/114-304.pdf"
+  },
+  {
+    "year": "114",
+    "department": "資訊管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-306.pdf",
+    "file": "114/114-306.pdf"
+  },
+  {
+    "year": "114",
+    "department": "財務管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-307.pdf",
+    "file": "114/114-307.pdf"
+  },
+  {
+    "year": "114",
+    "department": "風險管理與保險學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-308.pdf",
+    "file": "114/114-308.pdf"
+  },
+  {
+    "year": "114",
+    "department": "企業管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-305.pdf",
+    "file": "114/114-305.pdf"
+  },
+  {
+    "year": "114",
+    "department": "新聞學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-401.pdf",
+    "file": "114/114-401.pdf"
+  },
+  {
+    "year": "114",
+    "department": "廣告學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-402.pdf",
+    "file": "114/114-402.pdf"
+  },
+  {
+    "year": "114",
+    "department": "廣電學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-403.pdf",
+    "file": "114/114-403.pdf"
+  },
+  {
+    "year": "114",
+    "department": "英國語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-501.pdf",
+    "file": "114/114-501.pdf"
+  },
+  {
+    "year": "114",
+    "department": "斯拉夫語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-504.pdf",
+    "file": "114/114-504.pdf"
+  },
+  {
+    "year": "114",
+    "department": "112-504.pdf",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-504.pdf",
+    "file": "114/112-504.pdf"
+  },
+  {
+    "year": "114",
+    "department": "日本語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-506.pdf",
+    "file": "114/114-506.pdf"
+  },
+  {
+    "year": "114",
+    "department": "土耳其語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-508.pdf",
+    "file": "114/114-508.pdf"
+  },
+  {
+    "year": "114",
+    "department": "韓國語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-507.pdf",
+    "file": "114/114-507.pdf"
+  },
+  {
+    "year": "114",
+    "department": "阿拉伯語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-502.pdf",
+    "file": "114/114-502.pdf"
+  },
+  {
+    "year": "114",
+    "department": "歐洲語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-509.pdf",
+    "file": "114/114-509.pdf"
+  },
+  {
+    "year": "114",
+    "department": "東南亞語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-510.pdf",
+    "file": "114/114-510.pdf"
+  },
+  {
+    "year": "114",
+    "department": "法律系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-601.pdf",
+    "file": "114/114-601.pdf"
+  },
+  {
+    "year": "114",
+    "department": "應用數學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-701.pdf",
+    "file": "114/114-701.pdf"
+  },
+  {
+    "year": "114",
+    "department": "心理系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-702.pdf",
+    "file": "114/114-702.pdf"
+  },
+  {
+    "year": "114",
+    "department": "電子物理學士學位學程",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-782.pdf",
+    "file": "114/114-782.pdf"
+  },
+  {
+    "year": "114",
+    "department": "外交學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-203.pdf",
+    "file": "114/114-203.pdf"
+  },
+  {
+    "year": "114",
+    "department": "教育學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-102.pdf",
+    "file": "114/114-102.pdf"
+  },
+  {
+    "year": "114",
+    "department": "創新國際學院學士班（114.7.17更新）",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-ZU1.pdf",
+    "file": "114/114-ZU1.pdf"
+  },
+  {
+    "year": "114",
+    "department": "資訊科學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/114/114-703.pdf",
+    "file": "114/114-703.pdf"
+  },
+  {
+    "year": "113",
+    "department": "中文系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-101.pdf",
+    "file": "113/113-101.pdf"
+  },
+  {
+    "year": "113",
+    "department": "歷史系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-103.pdf",
+    "file": "113/113-103.pdf"
+  },
+  {
+    "year": "113",
+    "department": "哲學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-104.pdf",
+    "file": "113/113-104.pdf"
+  },
+  {
+    "year": "113",
+    "department": "政治學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-202.pdf",
+    "file": "113/113-202.pdf"
+  },
+  {
+    "year": "113",
+    "department": "社會學系(115.11.17更新)",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-204.pdf",
+    "file": "113/113-204.pdf"
+  },
+  {
+    "year": "113",
+    "department": "財政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-205.pdf",
+    "file": "113/113-205.pdf"
+  },
+  {
+    "year": "113",
+    "department": "公共行政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-206.pdf",
+    "file": "113/113-206.pdf"
+  },
+  {
+    "year": "113",
+    "department": "地政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-207.pdf",
+    "file": "113/113-207.pdf"
+  },
+  {
+    "year": "113",
+    "department": "經濟學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-208.pdf",
+    "file": "113/113-208.pdf"
+  },
+  {
+    "year": "113",
+    "department": "民族學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-209.pdf",
+    "file": "113/113-209.pdf"
+  },
+  {
+    "year": "113",
+    "department": "國際經營與貿易學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-301.pdf",
+    "file": "113/113-301.pdf"
+  },
+  {
+    "year": "113",
+    "department": "金融學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-302.pdf",
+    "file": "113/113-302.pdf"
+  },
+  {
+    "year": "113",
+    "department": "會計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-303.pdf",
+    "file": "113/113-303.pdf"
+  },
+  {
+    "year": "113",
+    "department": "統計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-304.pdf",
+    "file": "113/113-304.pdf"
+  },
+  {
+    "year": "113",
+    "department": "資訊管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-306.pdf",
+    "file": "113/113-306.pdf"
+  },
+  {
+    "year": "113",
+    "department": "財務管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-307.pdf",
+    "file": "113/113-307.pdf"
+  },
+  {
+    "year": "113",
+    "department": "風險管理與保險學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-308.pdf",
+    "file": "113/113-308.pdf"
+  },
+  {
+    "year": "113",
+    "department": "企業管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-305.pdf",
+    "file": "113/113-305.pdf"
+  },
+  {
+    "year": "113",
+    "department": "新聞學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-401.pdf",
+    "file": "113/113-401.pdf"
+  },
+  {
+    "year": "113",
+    "department": "廣告學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-402.pdf",
+    "file": "113/113-402.pdf"
+  },
+  {
+    "year": "113",
+    "department": "廣電學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-403.pdf",
+    "file": "113/113-403.pdf"
+  },
+  {
+    "year": "113",
+    "department": "英國語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-501.pdf",
+    "file": "113/113-501.pdf"
+  },
+  {
+    "year": "113",
+    "department": "斯拉夫語文學系(113.9.24更新)",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-504.pdf",
+    "file": "113/113-504.pdf"
+  },
+  {
+    "year": "113",
+    "department": "112-504.pdf",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-504.pdf",
+    "file": "113/112-504.pdf"
+  },
+  {
+    "year": "113",
+    "department": "日本語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-506.pdf",
+    "file": "113/113-506.pdf"
+  },
+  {
+    "year": "113",
+    "department": "土耳其語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-508.pdf",
+    "file": "113/113-508.pdf"
+  },
+  {
+    "year": "113",
+    "department": "韓國語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-507.pdf",
+    "file": "113/113-507.pdf"
+  },
+  {
+    "year": "113",
+    "department": "阿拉伯語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-502.pdf",
+    "file": "113/113-502.pdf"
+  },
+  {
+    "year": "113",
+    "department": "歐洲語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-509.pdf",
+    "file": "113/113-509.pdf"
+  },
+  {
+    "year": "113",
+    "department": "東南亞語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-510.pdf",
+    "file": "113/113-510.pdf"
+  },
+  {
+    "year": "113",
+    "department": "法律系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-601.pdf",
+    "file": "113/113-601.pdf"
+  },
+  {
+    "year": "113",
+    "department": "應用數學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-701.pdf",
+    "file": "113/113-701.pdf"
+  },
+  {
+    "year": "113",
+    "department": "心理系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-702.pdf",
+    "file": "113/113-702.pdf"
+  },
+  {
+    "year": "113",
+    "department": "電子物理學士學位學程",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-782.pdf",
+    "file": "113/113-782.pdf"
+  },
+  {
+    "year": "113",
+    "department": "外交學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-203.pdf",
+    "file": "113/113-203.pdf"
+  },
+  {
+    "year": "113",
+    "department": "教育學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-102.pdf",
+    "file": "113/113-102.pdf"
+  },
+  {
+    "year": "113",
+    "department": "創新國際學院學士班",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-ZU1.pdf",
+    "file": "113/113-ZU1.pdf"
+  },
+  {
+    "year": "113",
+    "department": "資訊科學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/113/113-703.pdf",
+    "file": "113/113-703.pdf"
+  },
+  {
+    "year": "112",
+    "department": "中文系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-101.pdf",
+    "file": "112/112-101.pdf"
+  },
+  {
+    "year": "112",
+    "department": "歷史系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-103.pdf",
+    "file": "112/112-103.pdf"
+  },
+  {
+    "year": "112",
+    "department": "哲學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-104.pdf",
+    "file": "112/112-104.pdf"
+  },
+  {
+    "year": "112",
+    "department": "政治學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-202.pdf",
+    "file": "112/112-202.pdf"
+  },
+  {
+    "year": "112",
+    "department": "社會學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-204.pdf",
+    "file": "112/112-204.pdf"
+  },
+  {
+    "year": "112",
+    "department": "財政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-205.pdf",
+    "file": "112/112-205.pdf"
+  },
+  {
+    "year": "112",
+    "department": "公共行政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-206.pdf",
+    "file": "112/112-206.pdf"
+  },
+  {
+    "year": "112",
+    "department": "地政學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-207.pdf",
+    "file": "112/112-207.pdf"
+  },
+  {
+    "year": "112",
+    "department": "經濟學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-208.pdf",
+    "file": "112/112-208.pdf"
+  },
+  {
+    "year": "112",
+    "department": "民族學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-209.pdf",
+    "file": "112/112-209.pdf"
+  },
+  {
+    "year": "112",
+    "department": "國際經營與貿易學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-301.pdf",
+    "file": "112/112-301.pdf"
+  },
+  {
+    "year": "112",
+    "department": "金融學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-302.pdf",
+    "file": "112/112-302.pdf"
+  },
+  {
+    "year": "112",
+    "department": "會計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-303.pdf",
+    "file": "112/112-303.pdf"
+  },
+  {
+    "year": "112",
+    "department": "統計學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-304.pdf",
+    "file": "112/112-304.pdf"
+  },
+  {
+    "year": "112",
+    "department": "資訊管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-306.pdf",
+    "file": "112/112-306.pdf"
+  },
+  {
+    "year": "112",
+    "department": "財務管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-307.pdf",
+    "file": "112/112-307.pdf"
+  },
+  {
+    "year": "112",
+    "department": "風險管理與保險學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-308.pdf",
+    "file": "112/112-308.pdf"
+  },
+  {
+    "year": "112",
+    "department": "企業管理學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-305.pdf",
+    "file": "112/112-305.pdf"
+  },
+  {
+    "year": "112",
+    "department": "新聞學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-401.pdf",
+    "file": "112/112-401.pdf"
+  },
+  {
+    "year": "112",
+    "department": "廣告學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-402.pdf",
+    "file": "112/112-402.pdf"
+  },
+  {
+    "year": "112",
+    "department": "廣電學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-403.pdf",
+    "file": "112/112-403.pdf"
+  },
+  {
+    "year": "112",
+    "department": "英國語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-501.pdf",
+    "file": "112/112-501.pdf"
+  },
+  {
+    "year": "112",
+    "department": "斯拉夫語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-504.pdf",
+    "file": "112/112-504.pdf"
+  },
+  {
+    "year": "112",
+    "department": "日本語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-506.pdf",
+    "file": "112/112-506.pdf"
+  },
+  {
+    "year": "112",
+    "department": "土耳其語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-508.pdf",
+    "file": "112/112-508.pdf"
+  },
+  {
+    "year": "112",
+    "department": "韓國語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-507.pdf",
+    "file": "112/112-507.pdf"
+  },
+  {
+    "year": "112",
+    "department": "阿拉伯語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-502.pdf",
+    "file": "112/112-502.pdf"
+  },
+  {
+    "year": "112",
+    "department": "歐洲語文學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-509.pdf",
+    "file": "112/112-509.pdf"
+  },
+  {
+    "year": "112",
+    "department": "東南亞語文學士學位學程",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-510.pdf",
+    "file": "112/112-510.pdf"
+  },
+  {
+    "year": "112",
+    "department": "法律系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-601.pdf",
+    "file": "112/112-601.pdf"
+  },
+  {
+    "year": "112",
+    "department": "應用數學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-701.pdf",
+    "file": "112/112-701.pdf"
+  },
+  {
+    "year": "112",
+    "department": "心理系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-702.pdf",
+    "file": "112/112-702.pdf"
+  },
+  {
+    "year": "112",
+    "department": "電子物理學士學位學程",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-782.pdf",
+    "file": "112/112-782.pdf"
+  },
+  {
+    "year": "112",
+    "department": "外交學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-203.pdf",
+    "file": "112/112-203.pdf"
+  },
+  {
+    "year": "112",
+    "department": "教育學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-102.pdf",
+    "file": "112/112-102.pdf"
+  },
+  {
+    "year": "112",
+    "department": "創新國際學院學士班",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-ZU1.pdf",
+    "file": "112/112-ZU1.pdf"
+  },
+  {
+    "year": "112",
+    "department": "資訊科學系",
+    "url": "https://aca.nccu.edu.tw/download/minor/112/112-703.pdf",
+    "file": "112/112-703.pdf"
+  }
+]

@@ -1,0 +1,254 @@
+{
+  "title": "企業管理學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "114",
+    "gopnum": "",
+    "depnum": "305"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 企業管理學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝114學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 經濟學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 000219 不限 000219 無 初級會計學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 000314 不限 000314 無 微積分 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 000712 不限 000712 無 管理學 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 000348 不限 000348 無 初級會計學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 不限 000318 不限 000318 先修：初級會計學(一) 管理科學 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修：管理學 商事法 必修 2 1 無 無 ｖ 無 無 無 無 無 不限 000604 不限 000604 無 統計學（一） 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 組織行為 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修：管理學 人力資源管理 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 先修：管理學與組織行為 行銷管理 必修 3 1 無 無 無 ｖ 無 無 無 無 不限 000350 不限 000350 先修：管理學與經濟學 財務管理 必修 3 1 無 無 無 ｖ 無 無 無 無 不限 000347 不限 000347 先修：經濟學與初級會計學（一）（二）；二上或二下修習。 統計學（二） 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本院開課 無 需為本院開課 無 無 資訊管理 必修 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 三上或三下修習 營運與供應鏈管理 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 無 企業倫理與社會責任 必修 1 1 無 無 無 無 無 ｖ 無 無 需為本院開課 無 需為本院開課 無 大三或大四修習 策略管理 必修 3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本系開課 無 先修：營運與供應鏈管理、行銷管理、人力資源管理、資訊管理及財務管理等五管；四上或四下修習 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 1.本系必修科目原則上需修本系開課的，不得逕至外系修習；惟修習本院所開之英文授課之同名課程，則予以承認。 2.全學年之必修課，若上學期不及格者，是否可續修下學期，由任課教師決定。 3.微積分及商事法若修習學年課，須修畢上下學期，方得承認上學期為本系必修科目，上學期科目學分數逾規定上限時，依本表所定該科目學分採計學分，下學期計入選修學分。 4.所有必修科目，同年級允許跨班選課人數由任課老師自定。 5.有列「先修科目」的部分，原則上均需修過先修科目後才能修此科目。 6.「全民國防教育軍事訓練」課程採計4學分為畢業學分；體育選修課不採計為畢業學分。 辦公室電話： 87064 觀看其他系必修科目表 ",
+  "course_count": 17,
+  "courses": [
+    {
+      "name": "經濟學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000219",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000219",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000314",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000314",
+      "note": "無"
+    },
+    {
+      "name": "微積分",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000712",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000712",
+      "note": "無"
+    },
+    {
+      "name": "管理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000348",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000348",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000318",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000318",
+      "note": "先修：初級會計學(一)"
+    },
+    {
+      "name": "管理科學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修：管理學"
+    },
+    {
+      "name": "商事法",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000604",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000604",
+      "note": "無"
+    },
+    {
+      "name": "統計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "組織行為",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修：管理學"
+    },
+    {
+      "name": "人力資源管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修：管理學與組織行為"
+    },
+    {
+      "name": "行銷管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000350",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000350",
+      "note": "先修：管理學與經濟學"
+    },
+    {
+      "name": "財務管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "000347",
+      "double_major_rule": "不限",
+      "double_major_code_req": "000347",
+      "note": "先修：經濟學與初級會計學（一）（二）；二上或二下修習。"
+    },
+    {
+      "name": "統計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "資訊管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "三上或三下修習"
+    },
+    {
+      "name": "營運與供應鏈管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "企業倫理與社會責任",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "大三或大四修習"
+    },
+    {
+      "name": "策略管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修：營運與供應鏈管理、行銷管理、人力資源管理、資訊管理及財務管理等五管；四上或四下修習"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "title": "會計學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "112",
+    "gopnum": "",
+    "depnum": "303"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 會計學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝112學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 民法概要 必修 2 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 無 初級會計學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 經濟學 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本院開課 無 不限 無 無 初級會計學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 初級會計學（一） 微積分 必修 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 無 統計學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 統計學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本院開課 無 需為本院開課 無 無 中級會計學（一） 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 初級會計學（二） 成本管理會計（一） 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 初級會計學（二） 商事法 必修 2 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 無 中級會計學（二） 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本院開課 無 需為本院開課 無 中級會計學（一） 成本管理會計（二） 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本院開課 無 需為本院開課 無 成本管理會計（一） 高級會計學（一） 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 中級會計學（二） 會計資訊系統（一） 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 初級會計學（二） 企業倫理與社會責任 必修 1 1 無 無 無 無 無 ｖ 無 無 需為本院開課 無 需為本院開課 無 無 高級會計學（二） 必修 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 高級會計學（一） 審計學（一） 必修 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 中級會計學（二） 電腦審計 必修 1 1 無 無 無 無 無 無 無 ｖ 需為本系開課 無 需為本系開課 無 審計學（一） 風險管理 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 七選一 管理學 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 七選一 行銷管理 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 七選一 財務管理 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 七選一 人力資源管理 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 七選一 商業分析 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 七選一 營運與供應鏈管理 群A 3 1 無 無 ｖ 無 無 無 無 無 需為本院開課 無 需為本院開課 無 七選一 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：七選一 修課特殊規定： 1、本系專業必修課程非經系主任核可，不得至外系修習。 2、必(群)修科目單學期課程，修習全學年上學期科目學分數逾規定上限時，依本表所訂該科目學分數採計學分，修習該科目下學期課程亦計入本系選修學分計算。 3、「全民國防教育軍事訓練」課程及體育選修課不計入畢業學分。 4.「商業分析」課程包含不同領域，每學期開課將依師資專長給予不同的副標題，該科目在群修課程(7選1)中至多僅採計(3學分)，其餘修課學分將計入學生的選修學分。 辦公室電話： 87041 觀看其他系必修科目表 ",
+  "course_count": 25,
+  "courses": [
+    {
+      "name": "民法概要",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "經濟學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "初級會計學（一）"
+    },
+    {
+      "name": "微積分",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "統計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "統計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中級會計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "初級會計學（二）"
+    },
+    {
+      "name": "成本管理會計（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "初級會計學（二）"
+    },
+    {
+      "name": "商事法",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中級會計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "中級會計學（一）"
+    },
+    {
+      "name": "成本管理會計（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "成本管理會計（一）"
+    },
+    {
+      "name": "高級會計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "中級會計學（二）"
+    },
+    {
+      "name": "會計資訊系統（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "初級會計學（二）"
+    },
+    {
+      "name": "企業倫理與社會責任",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "高級會計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "高級會計學（一）"
+    },
+    {
+      "name": "審計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "中級會計學（二）"
+    },
+    {
+      "name": "電腦審計",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "審計學（一）"
+    },
+    {
+      "name": "風險管理",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "七選一"
+    },
+    {
+      "name": "管理學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "七選一"
+    },
+    {
+      "name": "行銷管理",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "七選一"
+    },
+    {
+      "name": "財務管理",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "七選一"
+    },
+    {
+      "name": "人力資源管理",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "七選一"
+    },
+    {
+      "name": "商業分析",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "七選一"
+    },
+    {
+      "name": "營運與供應鏈管理",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "七選一"
+    }
+  ]
+}

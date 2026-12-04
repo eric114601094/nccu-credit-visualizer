@@ -1,0 +1,296 @@
+{
+  "title": "英國語文學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "113",
+    "gopnum": "",
+    "depnum": "501"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 英國語文學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝113學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 英語語言學概論 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 西洋文學概論 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 英語口語訓練（一）：口語訓練與聽力 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 寫作與閱讀（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 文學作品讀法 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 英語口語訓練（二）：口語訓練與閱讀 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修科目:英語口語訓練（一）：口語訓練與聽力 寫作與閱讀（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修科目:寫作與閱讀（一） 英語口語訓練（三）：口語訓練與閱讀 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修科目:英語口語訓練（二）：口語訓練與閱讀 寫作與閱讀（三） 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修科目:寫作與閱讀（一）（二） 翻譯專題 必修 3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本系開課 無 無 進階英語口語訓練 群A 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 進階寫作 群A 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 語言與認知 群B 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 語言學習導論 群B 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 語言與社會 群B 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 英國文學：1600以前 群C 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 英國文學：1600至1800 群C 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 十九世紀英國文學 群C 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 美國文學 群C 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 二十世紀英國文學 群C 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 無 規定必修：    51    學分 本系最低畢業總學分數：128學分(全民國防教育軍事訓練及體育選修課不採計為畢業學分) 群修條件說明: 群A：此群修課程中至少必修一門。 群B：此群修課程中至少必修一門。 群C：英、美國文學五門課程中至少必修四門。 修課特殊規定： 1.本系自九十一學年度起規劃文學、語言學/英語教學學程，依規定修畢學程者，得由本系授予學程證書，學生亦可不修習上述學程，自由修習本系所有選修科目。其他相關規定請見系網頁。 2.有「銜接性質」及「(一)、(二)」之科目，不能同時選修，也不得跳修；兩學期皆通過者方能選修下一級課程。如欲申請跳修或免修，請依本系跳修辦法及免修辦法提出申請。 3.全學年之科目，未選修「上學期」者不得跳修「下學期」；補(重)修亦然。 4.全學年的科目，若上學期不及格，須經主任簽名核准，始得續修下學期。 辦公室電話： 63914 觀看其他系必修科目表 ",
+  "course_count": 20,
+  "courses": [
+    {
+      "name": "英語語言學概論",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "西洋文學概論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "英語口語訓練（一）：口語訓練與聽力",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "寫作與閱讀（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "文學作品讀法",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "英語口語訓練（二）：口語訓練與閱讀",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修科目:英語口語訓練（一）：口語訓練與聽力"
+    },
+    {
+      "name": "寫作與閱讀（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修科目:寫作與閱讀（一）"
+    },
+    {
+      "name": "英語口語訓練（三）：口語訓練與閱讀",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修科目:英語口語訓練（二）：口語訓練與閱讀"
+    },
+    {
+      "name": "寫作與閱讀（三）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修科目:寫作與閱讀（一）（二）"
+    },
+    {
+      "name": "翻譯專題",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "進階英語口語訓練",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "進階寫作",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "語言與認知",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "語言學習導論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "語言與社會",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "英國文學：1600以前",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "英國文學：1600至1800",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "十九世紀英國文學",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "美國文學",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "二十世紀英國文學",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    }
+  ]
+}

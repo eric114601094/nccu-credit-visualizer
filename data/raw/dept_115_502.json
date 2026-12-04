@@ -1,0 +1,449 @@
+{
+  "title": "阿拉伯語文學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "115",
+    "gopnum": "",
+    "depnum": "502"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 阿拉伯語文學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝115學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 阿拉伯語（一） 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 應用阿拉伯語（一） 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 阿拉伯世界概論（一） 必修 2 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 實際修讀學期依開課規劃調整為主 阿拉伯語詞法概論 必修 2 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 阿拉伯語聽力與口說（一） 必修 1 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 阿拉伯語（二） 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語（一） 阿拉伯語語法（一） 必修 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語（一） 應用阿拉伯語（二） 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 應用阿拉伯語（一） 阿拉伯世界概論（二） 必修 2 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 實際修讀學期依開課規劃調整為主 阿拉伯語聽力與口說（二） 必修 1 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 阿拉伯語聽力與口說（一） 人工智慧與阿拉伯語翻譯修正 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；群修學分15學分，需選至少3門語言類課程 古典阿拉伯文選 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；群修學分15學分，需選至少3門語言類課程 阿拉伯語（三） 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；先修科目阿拉伯語（二）；群修學分15學分，需選至少3門語言類課程 阿拉伯語（四） 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；先修科目阿拉伯語（三）；群修學分15學分，需選至少3門語言類課程 阿拉伯語言學專題 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；群修學分15學分，需選至少3門語言類課程 阿拉伯語詞法學：文本閱讀 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；先修科目阿拉伯語詞法概論；群修學分15學分，需選至少3門語言類課程 阿拉伯語語法（二） 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；先修科目阿拉伯語語法（一）；群修學分15學分，需選至少3門語言類課程 阿拉伯應用文寫作 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；群修學分15學分，需選至少3門語言類課程 媒體阿拉伯語 群A 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言類科目；先修科目阿拉伯語（三）；群修學分15學分，需選至少3門語言類課程 古蘭經文選 群B 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言文化類科目；群修學分15學分，需選至少3門語言類課程 阿拉伯情詩選 群B 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言文化類科目；群修學分15學分，需選至少3門語言類課程 阿拉伯諺語 群B 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 語言文化類科目；群修學分15學分，需選至少3門語言類課程 中東政治與經濟 群C 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 文化類科目；群修學分15學分，需選至少3門語言類課程 伊斯蘭文明 群C 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 文化類科目；群修學分15學分，需選至少3門語言類課程 伊斯蘭教派 群C 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 文化類科目；群修學分15學分，需選至少3門語言類課程 阿拉伯文化專題 群C 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 文化類科目；群修學分15學分，需選至少3門語言類課程 阿拉伯現代文學專題 群C 2 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 文化類科目；群修學分15學分，需選至少3門語言類課程 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：語言類 群B：語言文化類 群C：文化類 群修學分15學分，需選至少3門語言類課程 修課特殊規定： 一、全民國防教育軍事訓練及體育選修課不列入本系畢業學分。 二、其餘規定依本系選課、學分承認注意事項及學校規定辦理。 辦公室電話： 63401 觀看其他系必修科目表 ",
+  "course_count": 27,
+  "courses": [
+    {
+      "name": "阿拉伯語（一）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "應用阿拉伯語（一）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "阿拉伯世界概論（一）",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "實際修讀學期依開課規劃調整為主"
+    },
+    {
+      "name": "阿拉伯語詞法概論",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "阿拉伯語聽力與口說（一）",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "阿拉伯語（二）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（一）"
+    },
+    {
+      "name": "阿拉伯語語法（一）",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語（一）"
+    },
+    {
+      "name": "應用阿拉伯語（二）",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "應用阿拉伯語（一）"
+    },
+    {
+      "name": "阿拉伯世界概論（二）",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "實際修讀學期依開課規劃調整為主"
+    },
+    {
+      "name": "阿拉伯語聽力與口說（二）",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "阿拉伯語聽力與口說（一）"
+    },
+    {
+      "name": "人工智慧與阿拉伯語翻譯修正",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "古典阿拉伯文選",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯語（三）",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；先修科目阿拉伯語（二）；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯語（四）",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；先修科目阿拉伯語（三）；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯語言學專題",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯語詞法學：文本閱讀",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；先修科目阿拉伯語詞法概論；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯語語法（二）",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；先修科目阿拉伯語語法（一）；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯應用文寫作",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "媒體阿拉伯語",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言類科目；先修科目阿拉伯語（三）；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "古蘭經文選",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言文化類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯情詩選",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言文化類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯諺語",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "語言文化類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "中東政治與經濟",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "文化類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "伊斯蘭文明",
+      "type": "群C",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "文化類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "伊斯蘭教派",
+      "type": "群C",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "文化類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯文化專題",
+      "type": "群C",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "文化類科目；群修學分15學分，需選至少3門語言類課程"
+    },
+    {
+      "name": "阿拉伯現代文學專題",
+      "type": "群C",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "文化類科目；群修學分15學分，需選至少3門語言類課程"
+    }
+  ]
+}

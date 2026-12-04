@@ -1,0 +1,344 @@
+{
+  "title": "法律學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "111",
+    "gopnum": "",
+    "depnum": "601"
+  },
+  "required_credits": 49.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 法律學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝111學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 民法總則 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 刑法（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 基礎法學導論 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 民法債編總論（一） 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修民法總則 刑法（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修刑法（一） 民法物權 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修民法總則 民法債編總論（二） 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 先修民法總則 身分法 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 先修民法總則 民事訴訟法（一） 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 刑事訴訟法（一） 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 商事法總論與公司法 群A 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 群A：應至少修習3門 票據法 群A 2 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 群A：應至少修習3門 保險法 群A 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 群A：應至少修習3門 證券交易法 群A 3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本系開課 無 群A：應至少修習3門 憲法 群B 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群B：應至少修習3門 國際公法 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 群B：應至少修習3門；V為可能開課學期 行政法（一） 群B 2 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群B：應至少修習3門 行政法（二） 群B 2 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 群B：應至少修習3門；先修行政法（一） 英美法導論 群C 2 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群C：應至少修習1門 法律倫理 群C 2 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 群C：應至少修習1門 公法綜合研習 群D 2 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群D：應至少修習1門 民事法綜合研習 群D 2 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群D：應至少修習1門 刑事法綜合研習 群D 2 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群D：應至少修習1門 財經法綜合研習 群D 2 1 無 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 群D：應至少修習1門 規定必修：    49    學分 本系最低畢業總學分數：128學分 群修條件說明: 「財法學門」（群A）應至少修習3門 「公法學門」（群B）應至少修習3門 「共同科目」（群C）應至少修習1門 綜合研習課程（群D）應至少修習1門 修課特殊規定： 一、法律系學生最低畢業學分128；修讀法律系雙主修學生應修畢法律專業科目49~51學分，學生不得以原學系或外校課程抵免，亦不得以修習本系所開設但不開放法律系學生修習之課程申辦抵免（如：商事法、民法概要等）；修讀法律系輔系學生應修畢法律專業科目40學分（請上教務處課務組網頁查閱輔系科目表）。 二、法律基礎科目專業科目（適用法律系學生及雙主修生，輔系生不適用）： 基礎科目共21科，合計57學分，至少應修49~51學分。 必、群修條件說明： 「刑法學門」、「民法學門」、「基法學門」皆為必修課程 「財法學門」（群A）應至少修習3門 「公法學門」（群B）應至少修習3門 「共同科目」（群C）應至少修習1門 綜合研習課程（群D）應至少修習1門 三、本系擋修課程規定（適用於法律系本系生、輔系生、雙主修生）： 未修畢民法總則，不得修習民法債編總論（一）、民法債編總論（二）、民法物權、身分法；未修畢刑法（一），不得修習刑法（二）；未修畢行政法（一），不得修習行政法（二）；但經該科目任課教師同意者，不在此限，請填具「被擋修科目允許修習認定單」送交本系助教辦理選課。 四、本系學生至外系選修與本系法律群修科目名稱相同之課程（如金融系之保險法、政治系之行政法），不予承認。 五、本系學生選修全民國防教育軍事訓練及體育選修課不計入畢業學分。 辦公室電話： 51415 觀看其他系必修科目表 ",
+  "course_count": 24,
+  "courses": [
+    {
+      "name": "民法總則",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "刑法（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "基礎法學導論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "民法債編總論（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修民法總則"
+    },
+    {
+      "name": "刑法（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修刑法（一）"
+    },
+    {
+      "name": "民法物權",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修民法總則"
+    },
+    {
+      "name": "民法債編總論（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修民法總則"
+    },
+    {
+      "name": "身分法",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "先修民法總則"
+    },
+    {
+      "name": "民事訴訟法（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "刑事訴訟法（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "商事法總論與公司法",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群A：應至少修習3門"
+    },
+    {
+      "name": "票據法",
+      "type": "群A",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群A：應至少修習3門"
+    },
+    {
+      "name": "保險法",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群A：應至少修習3門"
+    },
+    {
+      "name": "證券交易法",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群A：應至少修習3門"
+    },
+    {
+      "name": "憲法",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B：應至少修習3門"
+    },
+    {
+      "name": "國際公法",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B：應至少修習3門；V為可能開課學期"
+    },
+    {
+      "name": "行政法（一）",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B：應至少修習3門"
+    },
+    {
+      "name": "行政法（二）",
+      "type": "群B",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B：應至少修習3門；先修行政法（一）"
+    },
+    {
+      "name": "英美法導論",
+      "type": "群C",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群C：應至少修習1門"
+    },
+    {
+      "name": "法律倫理",
+      "type": "群C",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群C：應至少修習1門"
+    },
+    {
+      "name": "公法綜合研習",
+      "type": "群D",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群D：應至少修習1門"
+    },
+    {
+      "name": "民事法綜合研習",
+      "type": "群D",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群D：應至少修習1門"
+    },
+    {
+      "name": "刑事法綜合研習",
+      "type": "群D",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群D：應至少修習1門"
+    },
+    {
+      "name": "財經法綜合研習",
+      "type": "群D",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群D：應至少修習1門"
+    }
+  ]
+}

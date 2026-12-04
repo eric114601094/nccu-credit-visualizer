@@ -1,0 +1,403 @@
+{
+  "title": "民族學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "114",
+    "gopnum": "",
+    "depnum": "209"
+  },
+  "required_credits": 50.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 民族學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝114學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 民族學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 102/08/19依民族系便簽，所有必修均不以科目代號為認定方式。 台灣民族誌 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 民族語言學概論 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本院開課 無 無 中國民族誌 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 世界民族誌 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 民族學研究方法與實作 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 民族政策 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 中國民族史（Ⅰ） 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 無 台灣民族史 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 專題實作 必修 2 1 無 無 無 無 無 ｖ ｖ 無 需為本系開課 無 需為本院開課 無 無 中國民族史（Ⅱ） 必修 2 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 無 台灣原住民語言—泰雅語 群A 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 民族語言六選一 台灣原住民語言—賽德克語 群A 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 民族語言六選一 滿語 群A 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 民族語言六選一 維吾爾語 群A 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 民族語言六選一 蒙古語：息利爾蒙文 群A 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 民族語言六選一；\r\n「蒙古語」將分「蒙古語：傳統蒙文」、「蒙古語：息利爾蒙文」每年輪流開設。 蒙古語：傳統蒙文 群A 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 民族語言六選一；\r\n「蒙古語」將分「蒙古語：傳統蒙文」、「蒙古語：息利爾蒙文」每年輪流開設。 藏語 群A 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 民族語言六選一 民族文學 群B 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本院開課 無 「人文與藝術」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 民族地理 群B 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 「環境與實作」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 民族宗教 群B 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本院開課 無 「人文與藝術」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 民族問題 群B 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 「社會與公共治理」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 民族經濟 群B 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本院開課 無 「環境與實作」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 民族藝術 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 「人文與藝術」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 進階田野調查課程 群B 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 「環境與實作」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 公共人類學 群B 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 「社會與公共治理」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 民族教育 群B 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 「社會與公共治理」學群。至少應於三學群中選擇二學群，共修習三門課9學分。 規定必修：    50    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：民族語言六選一 群B：至少應於三學群中選擇二學群，共修習三門課9學分。 修課特殊規定： 1.民族系專業必修(含群修)共計50學分。 2.選修學分46學分：包含民族系專業選修(科目代號前三碼為209、259)、外系(校)選修、學程、輔系及雙主修。除重複修習已及格相同名稱及校際課程由學系認定外，其餘皆採計為畢業學分。 3.群A：『民族語言課程』為群修六選一課程，必須至少修畢一科，上下學期共四學分。原授課教師開設之『進階性民族語言課程』則為選修課程。修習過程仍須符合循序原則，不可顛倒修習。 4.群B：至少應於三學群中選擇二學群，共修習三門課9學分。 5.學士班學生修業期間須修滿4學期體育必修，每學期2小時課程採計1學分，總計4學分，採計為畢業學分。 6.全民國防教育軍事訓練及體育選修課不採計為畢業學分。 辦公室電話： 50551 觀看其他系必修科目表 ",
+  "course_count": 27,
+  "courses": [
+    {
+      "name": "民族學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "102/08/19依民族系便簽，所有必修均不以科目代號為認定方式。"
+    },
+    {
+      "name": "台灣民族誌",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "民族語言學概論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中國民族誌",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "世界民族誌",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "民族學研究方法與實作",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "民族政策",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中國民族史（Ⅰ）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "台灣民族史",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "專題實作",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2",
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中國民族史（Ⅱ）",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "台灣原住民語言—泰雅語",
+      "type": "群A",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "民族語言六選一"
+    },
+    {
+      "name": "台灣原住民語言—賽德克語",
+      "type": "群A",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "民族語言六選一"
+    },
+    {
+      "name": "滿語",
+      "type": "群A",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "民族語言六選一"
+    },
+    {
+      "name": "維吾爾語",
+      "type": "群A",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "民族語言六選一"
+    },
+    {
+      "name": "蒙古語：息利爾蒙文",
+      "type": "群A",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "民族語言六選一；\r\n「蒙古語」將分「蒙古語：傳統蒙文」、「蒙古語：息利爾蒙文」每年輪流開設。"
+    },
+    {
+      "name": "蒙古語：傳統蒙文",
+      "type": "群A",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "民族語言六選一；\r\n「蒙古語」將分「蒙古語：傳統蒙文」、「蒙古語：息利爾蒙文」每年輪流開設。"
+    },
+    {
+      "name": "藏語",
+      "type": "群A",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "民族語言六選一"
+    },
+    {
+      "name": "民族文學",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「人文與藝術」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "民族地理",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「環境與實作」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "民族宗教",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「人文與藝術」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "民族問題",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "「社會與公共治理」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "民族經濟",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「環境與實作」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "民族藝術",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "「人文與藝術」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "進階田野調查課程",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「環境與實作」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "公共人類學",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「社會與公共治理」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    },
+    {
+      "name": "民族教育",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "「社會與公共治理」學群。至少應於三學群中選擇二學群，共修習三門課9學分。"
+    }
+  ]
+}

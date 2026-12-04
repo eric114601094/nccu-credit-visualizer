@@ -1,0 +1,173 @@
+{
+  "title": "心理學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "113",
+    "gopnum": "",
+    "depnum": "702"
+  },
+  "required_credits": 39.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 心理學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝113學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 心理及教育統計學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 702002 需為本系開課 702002 無 普通心理學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 需為本系開課 702001 需為本系開課 702001 無 心理實驗法 必修 4 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 702004 需為本系開課 702004 先修心理及教育統計學 心理實驗法實驗 必修 2 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 702005 需為本系開課 702005 先修心理及教育統計學 心理測驗 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 702007 需為本系開課 702007 先修普通心理學、心理及教育統計學 生理心理學 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 702006 需為本系開課 702006 先修普通心理學或人體生理學 性格心理學 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 702009 需為本系開課 702009 先修普通心理學 知覺心理學 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 702013 需為本系開課 702013 先修普通心理學 發展心理學 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 702010 需為本系開課 702010 先修普通心理學 人類學習與認知 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 702011 需為本系開課 702011 先修普通心理學 社會心理學 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 702012 需為本系開課 702012 先修普通心理學 規定必修：    39    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 1.體育選修課、全民國防教育軍事訓練均不列入畢業學分計算。 2.凡本系有開之必修課程，不得至他系或外校修習（有特殊原因請與系辦公室聯絡）。 3.本系最低畢業學分中之選修學分(57學分)，得由學生自行決定選修系內或系外課程。 辦公室電話： 63551 觀看其他系必修科目表 ",
+  "course_count": 11,
+  "courses": [
+    {
+      "name": "心理及教育統計學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702002",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702002",
+      "note": "無"
+    },
+    {
+      "name": "普通心理學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702001",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702001",
+      "note": "無"
+    },
+    {
+      "name": "心理實驗法",
+      "type": "必修",
+      "credits": "4",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702004",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702004",
+      "note": "先修心理及教育統計學"
+    },
+    {
+      "name": "心理實驗法實驗",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702005",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702005",
+      "note": "先修心理及教育統計學"
+    },
+    {
+      "name": "心理測驗",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702007",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702007",
+      "note": "先修普通心理學、心理及教育統計學"
+    },
+    {
+      "name": "生理心理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702006",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702006",
+      "note": "先修普通心理學或人體生理學"
+    },
+    {
+      "name": "性格心理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702009",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702009",
+      "note": "先修普通心理學"
+    },
+    {
+      "name": "知覺心理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702013",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702013",
+      "note": "先修普通心理學"
+    },
+    {
+      "name": "發展心理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702010",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702010",
+      "note": "先修普通心理學"
+    },
+    {
+      "name": "人類學習與認知",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702011",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702011",
+      "note": "先修普通心理學"
+    },
+    {
+      "name": "社會心理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "702012",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "702012",
+      "note": "先修普通心理學"
+    }
+  ]
+}

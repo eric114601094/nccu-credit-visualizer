@@ -1,0 +1,267 @@
+{
+  "title": "教育學系 非師資組",
+  "params": {
+    "gdetpe": "1",
+    "yy": "111",
+    "gopnum": "5",
+    "depnum": "102"
+  },
+  "required_credits": 30.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 教育學系\r\n                         【學士班】\r\n                         \r\n                         【非師資組】\r\n                         專業必修科目表一覽表 ﹝111學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 教育心理學 必修 2-3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 教育統計學 必修 2-3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 教育概論 必修 2-3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 教育社會學 必修 2-3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 教育行政 必修 2-3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 教育研究法 必修 2-3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 教育哲學 必修 2-3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 心理測驗與評量 必修 2-3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 無 教育議題專題 群A 2-3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 10科選7 輔導原理與實務 群A 2-3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 10科選7 教學媒體與運用 群A 2-3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 10科選7 教學原理 群A 2-3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 10科選7 學習評量 群A 2-3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 10科選7 特殊教育導論 群A 2-3 1 無 無 無 無 無 無 無 ｖ 需為本系開課 無 需為本系開課 無 10科選7 班級經營 群A 2-3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 10科選7 學校輔導工作 群A 2-3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 10科選7 課程發展與設計 群A 2-3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 10科選7 學校行政 群A 2-3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本系開課 無 10科選7 規定必修：    30    學分 本系最低畢業總學分數：128學分 非師資生必修合計30-45學分 群修條件說明: 群A 10科選7 修課特殊規定： 一、畢業總學分數128（全民國防教育軍事訓練及體育選修課不採計為畢業學分）。 二、其餘依政治大學相關課程規定辦理。 三、教材教法與教學實習為非師資組之選修課程。惟未選修教材教法者，不得選修教學實習，教材教法與教學實習須為同一類科。教材教法修習及格，該科目計入選修課程，但僅教學實習及格而教材教法未及格(含未修)時，該實習課學分不計入畢業總學分數。 辦公室電話： 62331 觀看其他系必修科目表 ",
+  "course_count": 18,
+  "courses": [
+    {
+      "name": "教育心理學",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "教育統計學",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "教育概論",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "教育社會學",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "教育行政",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "教育研究法",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "教育哲學",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "心理測驗與評量",
+      "type": "必修",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "教育議題專題",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "輔導原理與實務",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "教學媒體與運用",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "教學原理",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "學習評量",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "特殊教育導論",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "班級經營",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "學校輔導工作",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "課程發展與設計",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    },
+    {
+      "name": "學校行政",
+      "type": "群A",
+      "credits": "2-3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "10科選7"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "廣告學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "113",
+    "gopnum": "",
+    "depnum": "402"
+  },
+  "required_credits": 24.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 廣告學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝113學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 視覺傳達設計 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 「傳播與設計主修」必修 廣告創意 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本院開課 無 需為本院開課 無 「傳播與設計主修」必修 廣告策略與企劃 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本院開課 無 「策略與創意溝通主修」必修 公關策略與企劃 必修 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本院開課 無 「策略與創意溝通主修」必修 策略與創意溝通主修群修課程 群A 18 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 「策略與創意溝通主修」群修 傳播與設計主修群修課程 群B 18 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本院開課 無 「傳播與設計主修」群修 規定必修：    24    學分 本系最低畢業總學分數：128學分 群修條件說明: 無 修課特殊規定： 1.「全民國防教育軍事訓練」和「體育」選修課不列入畢業總學分。 2.修讀本系者至少須修畢24學分，含各主修的必修2科共6學分；其他18學分必須於「策略與創意溝通主修群修課程」及「傳播與設計主修群修課程」中修讀18學分。 3.「策略與創意溝通主修群修課程科目表」、「傳播與設計主修群修課程科目表」請見本系網頁。 辦公室電話： 67176 觀看其他系必修科目表 ",
+  "course_count": 6,
+  "courses": [
+    {
+      "name": "視覺傳達設計",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「傳播與設計主修」必修"
+    },
+    {
+      "name": "廣告創意",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本院開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「傳播與設計主修」必修"
+    },
+    {
+      "name": "廣告策略與企劃",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「策略與創意溝通主修」必修"
+    },
+    {
+      "name": "公關策略與企劃",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「策略與創意溝通主修」必修"
+    },
+    {
+      "name": "策略與創意溝通主修群修課程",
+      "type": "群A",
+      "credits": "18",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「策略與創意溝通主修」群修"
+    },
+    {
+      "name": "傳播與設計主修群修課程",
+      "type": "群B",
+      "credits": "18",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本院開課",
+      "double_major_code_req": "無",
+      "note": "「傳播與設計主修」群修"
+    }
+  ]
+}

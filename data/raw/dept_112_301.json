@@ -1,0 +1,386 @@
+{
+  "title": "國際經營與貿易學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "112",
+    "gopnum": "",
+    "depnum": "301"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 國際經營與貿易學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝112學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 微積分 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 無 不限 無 院共同必修 經濟學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 無 不限 無 院共同必修 初級會計學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 院共同必修 初級會計學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 院共同必修 行銷管理 必修 3 1 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 院共同選修 財務管理 必修 3 1 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 院共同選修 商事法 必修 2 1 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 院共同必修 管理學 必修 3 1 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 院共同必修 統計學（一） 必修 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 院共同必修 統計學（二） 必修 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 院共同必修 企業倫理與社會責任 必修 1 1 無 無 無 無 ｖ ｖ 無 無 不限 無 不限 無 院共同必修 國際買賣法 群A 3 1 無 無 ｖ ｖ ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群A至少修一門 國際經貿法 群A 3 1 無 無 ｖ ｖ ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群A至少修一門 國際經貿法專題 群A 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群A至少修一門(先修科目：國際經貿法) 國貿理論與政策 群B 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群B至少修一門 國際金融 群B 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群B至少修一門 國際金融專題 群B 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群B至少修一門 貿易與投資專題 群B 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群B至少修一門 國際企業管理 群C 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群C至少修一門 國際行銷管理 群C 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群C至少修一門 數據化投資分析 群D 3 1 無 無 ｖ ｖ ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群D至少修一門 用Python學財務計量 群D 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群D至少修一門 國際財務管理 群D 3 1 無 無 無 無 ｖ ｖ ｖ ｖ 需為本系開課 無 需為本系開課 無 群D至少修一門 規定必修：    51    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：系群修課程，至少修一門(群修課共計須修習五門15學分) 群B：系群修課程，至少修一門(群修課共計須修習五門15學分) 群C：系群修課程，至少修一門(群修課共計須修習五門15學分) 群D：系群修課程，至少修一門(群修課共計須修習五門15學分) 修課特殊規定： 1.須於群A、群B、群C、群D中至少各修習一門課程，群修課共計須修習五門15學分。 2.考量課程銜接，修習「國貿理論與政策」或「貿易與投資專題」前建議選修個體經濟學；修習「國際金融」或「國際金融專題」前建議選修總體經濟學。 3.群修課須修讀國貿系開課，不得至外系修讀。 4.體育選修課與「全民國防教育軍事訓練」等選修課程均不列入畢業學分計算。 5.必(群)修科目單學期課程，修習全學年上學期科目學分數逾規定上限時，依本表所訂該科目學分數採計學分，修習該科目下學期課程亦計入本系選修學分計算。 6.其他相關規定請洽系辦查詢或上國貿系網站，網址：https://ib.nccu.edu.tw 辦公室電話： 87006 觀看其他系必修科目表 ",
+  "course_count": 23,
+  "courses": [
+    {
+      "name": "微積分",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "經濟學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "初級會計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "初級會計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "行銷管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同選修"
+    },
+    {
+      "name": "財務管理",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同選修"
+    },
+    {
+      "name": "商事法",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "管理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "統計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "統計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "企業倫理與社會責任",
+      "type": "必修",
+      "credits": "1",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "院共同必修"
+    },
+    {
+      "name": "國際買賣法",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2",
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群A至少修一門"
+    },
+    {
+      "name": "國際經貿法",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2",
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群A至少修一門"
+    },
+    {
+      "name": "國際經貿法專題",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群A至少修一門(先修科目：國際經貿法)"
+    },
+    {
+      "name": "國貿理論與政策",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B至少修一門"
+    },
+    {
+      "name": "國際金融",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B至少修一門"
+    },
+    {
+      "name": "國際金融專題",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B至少修一門"
+    },
+    {
+      "name": "貿易與投資專題",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群B至少修一門"
+    },
+    {
+      "name": "國際企業管理",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群C至少修一門"
+    },
+    {
+      "name": "國際行銷管理",
+      "type": "群C",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群C至少修一門"
+    },
+    {
+      "name": "數據化投資分析",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2",
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群D至少修一門"
+    },
+    {
+      "name": "用Python學財務計量",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群D至少修一門"
+    },
+    {
+      "name": "國際財務管理",
+      "type": "群D",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2",
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "群D至少修一門"
+    }
+  ]
+}

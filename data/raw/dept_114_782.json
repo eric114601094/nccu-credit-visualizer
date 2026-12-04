@@ -1,0 +1,523 @@
+{
+  "title": "電子物理學士學位學程",
+  "params": {
+    "gdetpe": "1",
+    "yy": "114",
+    "gopnum": "",
+    "depnum": "782"
+  },
+  "required_credits": 42.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 電子物理學士學位學程\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝114學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 普通物理學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 無 普通物理學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 無 普通物理學實驗 必修 2 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 無 近代物理學 必修 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 無 電子學（一） 必修 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 無 電磁學（一） 必修 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 無 電磁學（二） 必修 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 微積分 群A 4-8 2 ｖ ｖ 無 無 無 無 無 無 不限 無 不限 無 無 微積分甲 群A 3-6 2 ｖ ｖ 無 無 無 無 無 無 不限 無 不限 無 無 數學軟體應用 群A 3 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 無 工程數學（一） 群A 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 無 計算機程式 群A 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 無 計算機程式設計 群A 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 無 高等微積分 群A 4-8 2 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 無 微分方程 群A 3-6 2 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 無 工程數學（二） 群A 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 無 線性代數 群A 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 無 古典力學 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 固態物理導論 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 奈米科技導論 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 計算物理導論 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 量子物理 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 資料結構 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 電子電路學 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 電子學（二） 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 機率論 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 無 複變函數論 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 半導體物理及元件導論 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 固態物理（一） 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 非線性物理 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 專題研究（一） 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 統計力學 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 量子力學（一） 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 量子計算 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 優化理論 群A 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 無 專題研究（二） 群A 3 1 無 無 無 無 無 ｖ 無 無 不限 無 不限 無 無 規定必修：    42    學分 取得本學程雙主修學位最低學分數：42學分 群修條件說明: 專業群修：至少22學分(其中微積分與微積分甲，只能擇一修習)。 修課特殊規定： 一、建議微積分為先修科目，或與「普通物理」同時修習。 二、必修及群修科目得依本校規定申請抵免。 三、學生依本科目表修習之課程，均採計為畢業學分，惟學年課僅修下學期，而未修畢上學期及格，不得採計為本學程群修課程學分。 四、取得本學程雙主修學位最低學分數為42學分，其中包含： (1)專業必修：20學分 (2)專業群修：至少22學分 (其中微積分與微積分甲，只能擇一修習) 五、專案申請以本學程為主修學系畢業之相關規定： 1.法源依據：本校學士班學生修讀雙主修、輔系辦法第十條第二項規定，學生修讀雙主修於應屆畢業當學期，如已修畢雙主修科目學分及符合該學系畢業條件並取得原學系輔系資格者，得專案申請以雙主修學系畢業，申請期限依校定申請放棄雙主修或輔系日程辦理。 2.本學程最低畢業總學分數為128學分，須包含以下學分： (1)校定共同必修32學分：含通識課程28學分、體育必修課4學分。(超修之通識學分數不計入畢業學分) (2)本學程專業必修20學分、專業群修22學分。 (3)選修54學分：可任選本學程或外系學分。 (4)全民國防教育軍事訓練及體育選修課不採計為畢業學分。 3.成績排名及成績優良獎勵說明： (1)畢業當學期排名及畢業排名依本校學生成績作業要點第六點規定辦理，如畢業當學期本學程僅一名畢業生，則僅以一人進行排名，其畢業當學期及畢業排名均為1/1(百分比為100%)，並依畢業生人數類推，學校不另於排名證書說明。 (2)以本學程為主修學系畢業者，畢業當學期排名人數未達10人，依據本校學士班學生學業成績優良獎勵辦法規定，將不予授獎。 4.本規定溯及適用目前在籍經核准自109學年度起修習本學程之學士班學生。 辦公室電話： 67767 觀看其他系必修科目表 ",
+  "course_count": 36,
+  "courses": [
+    {
+      "name": "普通物理學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "普通物理學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "普通物理學實驗",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "近代物理學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "電子學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "電磁學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "電磁學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "微積分",
+      "type": "群A",
+      "credits": "4-8",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "微積分甲",
+      "type": "群A",
+      "credits": "3-6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "數學軟體應用",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "工程數學（一）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "計算機程式",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "計算機程式設計",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "高等微積分",
+      "type": "群A",
+      "credits": "4-8",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "微分方程",
+      "type": "群A",
+      "credits": "3-6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "工程數學（二）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "線性代數",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "古典力學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "固態物理導論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "奈米科技導論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "計算物理導論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "量子物理",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "資料結構",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "電子電路學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "電子學（二）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "機率論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "複變函數論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "半導體物理及元件導論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "固態物理（一）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "非線性物理",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "專題研究（一）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "統計力學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "量子力學（一）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "量子計算",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "優化理論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "專題研究（二）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    }
+  ]
+}

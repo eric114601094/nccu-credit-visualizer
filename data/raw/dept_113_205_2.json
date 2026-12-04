@@ -1,0 +1,272 @@
+{
+  "title": "財政學系 公共經濟組",
+  "params": {
+    "gdetpe": "1",
+    "yy": "113",
+    "gopnum": "2",
+    "depnum": "205"
+  },
+  "required_credits": 56.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 財政學系\r\n                         【學士班】\r\n                         \r\n                         【公共經濟組】\r\n                         專業必修科目表一覽表 ﹝113學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 經濟學 必修 6 2 ｖ ｖ 無 無 無 無 無 無 不限 無 不限 無 無 民法概要 必修 2 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 無 初級會計學（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 無 微積分（一） 必修 3 1 ｖ 無 無 無 無 無 無 無 不限 無 不限 無 無 初級會計學（二） 必修 3 1 無 ｖ 無 無 無 無 無 無 不限 無 不限 無 初級會計學（一） 財政學 必修 6 2 無 無 ｖ ｖ 無 無 無 無 不限 無 不限 無 經濟學 個體經濟學 必修 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 先修科目：經濟學 統計學 （一） 必修 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 無 總體經濟學 必修 3 1 無 無 ｖ 無 無 無 無 無 不限 無 不限 無 先修科目：經濟學 統計學（二） 必修 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 統計學（一） 所得稅理論與制度 必修 3 1 無 無 無 無 ｖ ｖ 無 無 不限 無 不限 無 財政學 消費稅理論與制度 必修 3 1 無 無 無 無 ｖ ｖ 無 無 不限 無 不限 無 財政學 財產稅理論與制度 必修 3 1 無 無 無 無 ｖ ｖ 無 無 不限 無 不限 無 財政學 經濟數學 必修 3 1 無 無 無 無 ｖ 無 無 無 不限 無 不限 無 經濟學、微積分（一） 現代財政理論 必修 3 1 無 無 無 無 無 ｖ 無 無 不限 無 不限 無 財政學 租稅法（一） 必修 3 1 無 無 無 無 無 無 ｖ 無 不限 無 不限 無 財政學 個體經濟學 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 先修科目：經濟學 總體經濟學 群A 3 1 無 無 無 ｖ 無 無 無 無 不限 無 不限 無 先修科目：經濟學 規定必修：    56    學分 本系最低畢業總學分數：128學分 群修條件說明: 群A：需修習「個體經濟學」或「總體經濟學」其中一科全學年課程之下學期 修課特殊規定： 一、必修限制 1、「擋修科目」之規定，即需將擋修科目修畢且及格之後，方得修習有設定擋修之該科目。 2、甲乙雙班之必修課，本班學生無優先選修權，同學可自由選修甲、乙班課程。 3、上下學期選修不同班級課程，需經授課教師同意。 4、為公共經濟組、財政管理組學生，於群修科目：「個體經濟學」、「總體經濟學」二科，需選擇其一修習全學年必修科目之下學期課程。 5、全民國防教育軍事訓練及體育選修課不採計為畢業學分。 6、可至外系修習本系必修科目表中之必修課，不限修習別，但科目名稱與學分數須與本系必修科目表相同。 7、必（群）修科目單學期課程，修習全學年上學期科目學分數逾規定上限時，依本表所訂該科目學分數採計學分，修習該科目下學期課程亦計入本系選修學分計算。 二、特別注意事項 1、各科目之實習課，未列入正式課程之中，但請同學務必保留實習課程時段，以利安排輔導課程。 2、一年級同學於學年第二學期期末考開始前，完成選組，由班代繳交分組名單至系辦公室。完成選組後，於學士班三年級（含）以前欲更換組別，得於每學期期末考結束前，至系辦公室登記更換。 ※另建議修習科目（不列為必修科目）：現代經濟理論（一）、地方財政、國際經濟學、數理統計學、計量經濟學 辦公室電話： 50963 觀看其他系必修科目表 ",
+  "course_count": 18,
+  "courses": [
+    {
+      "name": "經濟學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "民法概要",
+      "type": "必修",
+      "credits": "2",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "微積分（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "初級會計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "初級會計學（一）"
+    },
+    {
+      "name": "財政學",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "經濟學"
+    },
+    {
+      "name": "個體經濟學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "先修科目：經濟學"
+    },
+    {
+      "name": "統計學 （一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "總體經濟學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "先修科目：經濟學"
+    },
+    {
+      "name": "統計學（二）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "統計學（一）"
+    },
+    {
+      "name": "所得稅理論與制度",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "財政學"
+    },
+    {
+      "name": "消費稅理論與制度",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "財政學"
+    },
+    {
+      "name": "財產稅理論與制度",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "財政學"
+    },
+    {
+      "name": "經濟數學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "經濟學、微積分（一）"
+    },
+    {
+      "name": "現代財政理論",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "財政學"
+    },
+    {
+      "name": "租稅法（一）",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "財政學"
+    },
+    {
+      "name": "個體經濟學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "先修科目：經濟學"
+    },
+    {
+      "name": "總體經濟學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "不限",
+      "course_code_req": "無",
+      "double_major_rule": "不限",
+      "double_major_code_req": "無",
+      "note": "先修科目：經濟學"
+    }
+  ]
+}

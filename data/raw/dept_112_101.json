@@ -1,0 +1,892 @@
+{
+  "title": "中國文學系",
+  "params": {
+    "gdetpe": "1",
+    "yy": "112",
+    "gopnum": "",
+    "depnum": "101"
+  },
+  "required_credits": 51.0,
+  "min_graduation_credits": 128.0,
+  "group_rules_text": "資料匯出 中國文學系\r\n                         【學士班】\r\n                         專業必修科目表一覽表 ﹝112學年度入學學生適用﹞ 科目名稱 修別 規定 學分 學期數 第一 學年 第二 學年 第三 學年 第四 學年 本系認定方式 須修本門課 之科目代碼 雙主修認定方式 雙主修須修 本門課之科目代碼 備註 (先修科目說明) 上 下 上 下 上 下 上 下 國學導讀 必修 3 1 ｖ 無 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 詩選 必修 3 1 無 ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 中國文學史 必修 6 2 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 文字學 必修 3 1 無 無 ｖ 無 無 無 無 無 需為本系開課 無 需為本系開課 無 無 詞選 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 歷代文選及習作 必修 3 1 無 無 無 ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 無 中國思想史 必修 6 2 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 無 聲韻學 必修 3 1 無 無 無 無 ｖ 無 無 無 需為本系開課 無 需為本系開課 無 無 曲選 必修 3 1 無 無 無 無 無 ｖ 無 無 需為本系開課 無 需為本系開課 無 無 訓詁學 必修 3 1 無 無 無 無 無 無 ｖ 無 需為本系開課 無 需為本系開課 無 無 左傳 群A 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 孟子 群A 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 經學通論 群A 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 諸子學通論 群A 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 論語 群A 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 老子 群A 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 兩漢經學 群A 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 荀子 群A 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 學庸 群A 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 韓非子 群A 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 魏晉玄學 群A 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 宋明理學 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 書經（尚書） 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 莊子 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 墨子 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 禮記 群A 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群一：思想類課程 中國近現代學術思潮 群A 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群一：思想類課程 易經（周易） 群A 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群一：思想類課程 清代學術思想 群A 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群一：思想類課程 隋唐佛學 群A 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群一：思想類課程 中國現代散文選讀 群B 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 文學概論 群B 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 史記 群B 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 俗文學概論 群B 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 語言學概論 群B 3 1 ｖ ｖ 無 無 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 中國神話選讀 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 中國現代小說選讀 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 中國現代文學史 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 中國現代詩選讀 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 文法學 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 專家詩 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 詩經 群B 3 1 無 無 ｖ ｖ 無 無 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 大陸當代小說選讀 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 中國古典文論 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 文心雕龍 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 文學批評 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 古典小說選讀 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 東亞漢學概論 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 紅樓夢 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 修辭學 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 專家文 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 專家詞 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 楚辭 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 臺灣文學史 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 臺灣文學選讀 群B 3 1 無 無 無 無 ｖ ｖ 無 無 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 中國現代戲劇選讀 群B 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 古典戲曲選讀 群B 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 專家曲 群B 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 辭賦選讀 群B 3 1 無 無 無 無 無 無 ｖ ｖ 需為本系開課 無 需為本系開課 無 學群二：語言文學類課程 規定必修：    51    學分 1.本系最低畢業總學分數：128學分 2.專業必修科目51學分，包括：必修課程36學分；群修課程15學分（「學群一」至少修足6學分，「學群二」均須至少修足9學分；超過15學分的部份，可視為本系選修學分）。 群修條件說明: 群A：學群一：思想類課程(群修課程以當學年開課學分數為準)。 群B：學群二：語言文學類課程(群修課程以當學年開課學分數為準)。 修課特殊規定： 1.專業必修科目應於開課年級修習，未經核准不得上修。 2.體育選修課及全民國防教育軍事訓練均不採計為畢業學分。 辦公室電話： 62303 觀看其他系必修科目表 ",
+  "course_count": 59,
+  "courses": [
+    {
+      "name": "國學導讀",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "詩選",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中國文學史",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "文字學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "詞選",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "歷代文選及習作",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "中國思想史",
+      "type": "必修",
+      "credits": "6",
+      "semester_count": "2",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "聲韻學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "曲選",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "訓詁學",
+      "type": "必修",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "無"
+    },
+    {
+      "name": "左傳",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "孟子",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "經學通論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "諸子學通論",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "論語",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "老子",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "兩漢經學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "荀子",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "學庸",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "韓非子",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "魏晉玄學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "宋明理學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "書經（尚書）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "莊子",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "墨子",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "禮記",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "中國近現代學術思潮",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "易經（周易）",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "清代學術思想",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "隋唐佛學",
+      "type": "群A",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群一：思想類課程"
+    },
+    {
+      "name": "中國現代散文選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "文學概論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "史記",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "俗文學概論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "語言學概論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "1-1",
+        "1-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "中國神話選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "中國現代小說選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "中國現代文學史",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "中國現代詩選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "文法學",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "專家詩",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "詩經",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "2-1",
+        "2-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "大陸當代小說選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "中國古典文論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "文心雕龍",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "文學批評",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "古典小說選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "東亞漢學概論",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "紅樓夢",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "修辭學",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "專家文",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "專家詞",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "楚辭",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "臺灣文學史",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "臺灣文學選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "3-1",
+        "3-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "中國現代戲劇選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "古典戲曲選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "專家曲",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    },
+    {
+      "name": "辭賦選讀",
+      "type": "群B",
+      "credits": "3",
+      "semester_count": "1",
+      "recommended_semesters": [
+        "4-1",
+        "4-2"
+      ],
+      "dept_rule": "需為本系開課",
+      "course_code_req": "無",
+      "double_major_rule": "需為本系開課",
+      "double_major_code_req": "無",
+      "note": "學群二：語言文學類課程"
+    }
+  ]
+}
