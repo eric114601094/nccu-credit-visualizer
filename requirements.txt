@@ -1,6 +1,3 @@
-cd ~/my_crawler
-cat << 'EOF' > requirements.txt
 streamlit
-plotly
 pandas
-EOF
+plotly
