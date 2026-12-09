@@ -79,6 +79,32 @@ def sync_track_states(active_tracks):
       track_contexts.pop(old_slot, None)
 
 
+# 建好 Google 表單後，將縮短網址貼在引號內（留空 "" 時按鈕會自動隱藏）
+FEEDBACK_FORM_URL = "https://forms.gle/3UiNXnuz9JGwkbru6"
+
+
+def render_footer():
+    """網站底部：使用提醒、免責聲明與勘誤回報按鈕"""
+    st.divider()
+    col_info, col_btn = st.columns([4.5, 1.5], vertical_alignment="center")
+
+    with col_info:
+        st.caption(
+            "**⚠️ 免責聲明與使用提醒**  \n"
+            "1. 本網站為學生自製之非官方學分試算工具，與國立政治大學教務處無涉；資料整理自公開之必修／輔系科目表與課程查詢系統，僅供修課規劃參考。  \n"
+            "2. 各系群修細則、擋修、雙主修／輔系重疊抵免與實際畢業資格認定，仍以**教務處、全人系統及各系所最新公告**為準。  \n"
+            "3. 本工具採免登入設計且不蒐集個人資料，重新整理或關閉分頁後勾選紀錄將重置，試算完成建議自行截圖保存。"
+        )
+
+    with col_btn:
+        if FEEDBACK_FORM_URL and "換成你的表單代碼" not in FEEDBACK_FORM_URL:
+            st.link_button(
+                "🐛 課綱勘誤／問題回報",
+                FEEDBACK_FORM_URL,
+                use_container_width=True,
+            )
+
+
 def main():
   init_state()
   db = get_database()
@@ -176,7 +202,7 @@ def main():
       grade_label,
       max_grade_level,
   )
-
+  render_footer()
 
 if __name__ == "__main__":
   main()
