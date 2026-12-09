@@ -157,33 +157,83 @@ def should_precheck_required(course, max_level):
   levels = [SEMESTER_ORDER[s] for s in sems if s in SEMESTER_ORDER]
   return bool(levels) and min(levels) <= max_level
 
+CN_NUM_MAP = {
+    "零": 0, "一": 1, "二": 2, "兩": 2, "三": 3, "四": 4,
+    "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10,
+}
+
+
+def _parse_cn_or_int(token):
+    token = str(token).strip()
+    if not token:
+        return None
+    if token.isdigit():
+        return int(token)
+    if token in CN_NUM_MAP:
+        return CN_NUM_MAP[token]
+    if token.startswith("十") and len(token) == 2 and token[1] in CN_NUM_MAP:
+        return 10 + CN_NUM_MAP[token[1]]
+    if token.endswith("十") and len(token) == 2 and token[0] in CN_NUM_MAP:
+        return CN_NUM_MAP[token[0]] * 10
+    if len(token) == 3 and token[1] == "十" and token[0] in CN_NUM_MAP and token[2] in CN_NUM_MAP:
+        return CN_NUM_MAP[token[0]] * 10 + CN_NUM_MAP[token[2]]
+    return None
+
+
+def _match_unit_and_target(text):
+    """從單段規則文字解析 ('學分' 或 '門', 目標數值)，找不到回傳 None"""
+    if not text:
+        return None
+
+    # 1. 優先比對明確標示的學分數（避免誤判「三軌三選二/共15學分」「共修習三門課9學分」）
+    m_cred = re.search(
+        r"(?:至少|須|應|需|任選|選修|修習|修畢|修滿|選|共)[^。\n\d]{0,10}(\d+(?:\.\d+)?)\s*學分",
+        text,
+    )
+    if m_cred:
+        return "學分", float(m_cred.group(1))
+
+    # 2. 比對明確標示的門數／科數（支援中文數字，如：應至少修習3門、至少修一門、選一門課）
+    m_cnt = re.search(
+        r"(?:至少|須|應|需|任選|選修|修習|修畢|修滿|選)\s*(?:修習|修畢|修滿|修|選)?\s*([0-9一二兩三四五六七八九十]+)\s*[門科種]",
+        text,
+    )
+    if m_cnt:
+        val = _parse_cn_or_int(m_cnt.group(1))
+        if val is not None:
+            return "門", float(val)
+
+    # 3. 比對「N選M / N科選M」簡寫（如：10科選7、群A四選二、三選一、9選3）
+    m_pick = re.search(
+        r"(?<!軌)([0-9一二兩三四五六七八九十]+)\s*(?:門課|門|科)?\s*選\s*([0-9一二兩三四五六七八九十]+)(?!\s*學群)",
+        text,
+    )
+    if m_pick:
+        val = _parse_cn_or_int(m_pick.group(2))
+        if val is not None:
+            return "門", float(val)
+
+    return None
+
+
 def estimate_group_rule(gname, courses, group_rules_text=""):
-  """回傳 (單位 '門'或'學分', 目標數值)"""
-  # 先從課程備註與全系群修說明中尋找
-  sources = [f"{c.get('dept_rule', '')} {c.get('note', '')}" for c in courses]
-  if group_rules_text:
-    sources.append(group_rules_text)
+    """回傳 (單位 '門'或'學分', 目標數值)"""
+    # 1. 優先從該群課程自身的備註與認定方式解析
+    for c in courses:
+        for field in (c.get("note", ""), c.get("dept_rule", "")):
+            res = _match_unit_and_target(field)
+            if res:
+                return res
 
-  for text in sources:
-    # 優先比對明確標註「幾門」（例如：群A：應至少修習3門）
-    m_cnt = re.search(rf"{re.escape(gname)}[^。\n]{{0,12}}(?:至少|須修|應修|滿|選)\s*(\d+)\s*門", text)
-    if m_cnt:
-      return "門", float(m_cnt.group(1))
-    # 其次比對「幾學分」
-    m_cred = re.search(rf"{re.escape(gname)}[^。\n]{{0,12}}(?:至少|須修|應修|滿|選)\s*(\d+)\s*學分", text)
-    if m_cred:
-      return "學分", float(m_cred.group(1))
+    # 2. 其次從全系「群修條件說明」中鎖定該群名稱後的說明段落
+    if group_rules_text:
+        m_seg = re.search(rf"{re.escape(gname)}[^。\n]{{0,35}}", group_rules_text)
+        if m_seg:
+            res = _match_unit_and_target(m_seg.group(0))
+            if res:
+                return res
 
-  # 備援：若備註沒寫群名，直接找第一個「至少X門／X學分」
-  for text in sources[:-1]:
-    m_cnt = re.search(r"(?:至少|須修|應修|滿|選)\s*(\d+)\s*門", text)
-    if m_cnt:
-      return "門", float(m_cnt.group(1))
-    m_cred = re.search(r"(?:至少|須修|應修|滿|選)\s*(\d+)\s*學分", text)
-    if m_cred:
-      return "學分", float(m_cred.group(1))
-
-  return "學分", sum(c.get("credits", 0.0) for c in courses)
+    return "學分", sum(c.get("credits", 0.0) for c in courses)
 
 
 def calculate_all(
