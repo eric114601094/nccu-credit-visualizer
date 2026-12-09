@@ -1,5 +1,6 @@
 import pandas as pd
 import streamlit as st
+import re, unicodedata
 from core import calculator
 from core.calculator import GEN_ED_FILTER_DOMAINS, PE_SLOTS
 
@@ -348,6 +349,9 @@ def render_tab_content(
   elif active_tab == "選修":
     st.subheader("🎯 選修與雙主修／輔系")
 
+    def _norm_course_name(name):
+      s = unicodedata.normalize("NFKC", str(unicodedata.name or "")).strip()
+      return re.sub(r"\((?:上|下|全|一|二|三|四)\)$", "", s).strip()
     if active_tracks:
       for tr in active_tracks:
         slot = tr["slot"]
@@ -423,6 +427,20 @@ def render_tab_content(
           .lower()
       )
 
+    # 建立「本系必群修／雙主修／輔系」課程名稱對照表，避免在一般選修重複加入
+    existing_course_source = {}
+    if dept_data:
+      for dc in dept_data.get("courses", []):
+        cname = str(dc.get("name", "")).strip()
+        if cname:
+          existing_course_source[cname] = f"本系{dc.get('req_kind', '必修')}"
+    for tr in active_tracks:
+      tkind = tr["kind"]
+      for tc in tr["data"].get("courses", []):
+        cname = str(tc.get("name", "")).strip()
+        if cname and cname not in existing_course_source:
+          existing_course_source[cname] = tkind
+
     if chosen_unit != "全部開課單位" or kw:
       filtered = [
           c
@@ -434,7 +452,8 @@ def render_tab_content(
       for c in filtered[:25]:
         cid = c["id"]
         is_added = cid in selected_ids
-        c_l, c_r = st.columns([5.5, 1])
+        dup_source = existing_course_source.get(str(c["name"]).strip())
+        c_l, c_r = st.columns([5.3, 1.2])
         with c_l:
           st.write(
               f"**{c['name']}**（{c['credits']:g} 學分）— {c['department']}｜`{c['code6']}`"
@@ -442,10 +461,17 @@ def render_tab_content(
         with c_r:
           if is_added:
             st.button(
-                "已加入 ✓",
+                "移除",
                 key=f"el_btn_{cid}",
                 on_click=_remove_item,
                 args=("selected_elective_ids", cid),
+                use_container_width=True,
+            )
+          elif dup_source:
+            st.button(
+                f"已列於{dup_source}",
+                key=f"el_btn_dup_{cid}",
+                disabled=True,
                 use_container_width=True,
             )
           else:
