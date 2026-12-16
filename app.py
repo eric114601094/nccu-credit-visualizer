@@ -5,7 +5,8 @@ app.py — 政大學分可視化網站主入口程式（Streamlit 渲染協調�
 作為整體應用程式的啟動入口，負責設定網頁組態、透過 @st.cache_data 快取全校課程
 資料庫、管理跨分頁共享的 st.session_state 勾選狀態，並依序串接：
 「頂部身分選單（ui/header.py） → 學分計算引擎（core/calculator.py） →
-中段置頂圓餅圖儀表板（ui/charts_area.py） → 下方四大功能分頁（ui/tabs_content.py）」。
+中段置頂圓餅圖儀表板（ui/charts_area.py） → 下方四大功能分頁（ui/tabs_content.py） →
+頁尾免責聲明與回饋表單」。
 
 【執行方式】
 - 本機開發：./venv/bin/python -m streamlit run app.py
@@ -19,7 +20,7 @@ from ui.header import render_header
 from ui.tabs_content import render_tab_content
 
 # ==============================================================================
-# 一、頁面組態、分頁常數與置頂圓餅圖樣式（CSS）
+# 一、頁面組態、分頁常數、回饋表單與置頂樣式（CSS）
 # ==============================================================================
 
 st.set_page_config(page_title="政大學分可視化網站", page_icon="🎓", layout="wide")
@@ -30,6 +31,9 @@ TABS = [
     ("通識", "🌍 通識"),
     ("選修", "🎯 選修"),
 ]
+
+# 課綱勘誤／問題回報 Google 表單網址（留空 "" 時按鈕會自動隱藏）
+FEEDBACK_FORM_URL = "https://forms.gle/WqbW2gLT7uBSDzN19s"
 
 # 透過 CSS :has() 精準鎖定含 .sticky-charts-anchor 的容器，實現下滑時圓餅圖置頂固定
 STICKY_CHARTS_CSS = """
@@ -70,7 +74,7 @@ div[data-testid="stVerticalBlock"]:has(> div.element-container .sticky-charts-an
 
 
 # ==============================================================================
-# 二、資料快取與 Session State 狀態管理函式
+# 二、資料快取、Session State 狀態管理與頁尾元件
 # ==============================================================================
 
 
@@ -143,13 +147,35 @@ def sync_track_states(active_tracks):
       track_contexts.pop(old_slot, None)
 
 
+def render_footer():
+  """網站底部：使用提醒、免責聲明與勘誤回報按鈕。"""
+  st.divider()
+  col_info, col_btn = st.columns([4.5, 1.5], vertical_alignment="center")
+
+  with col_info:
+    st.caption(
+        "**⚠️ 免責聲明與使用提醒**  \n"
+        "1. 本網站為學生自製之非官方學分試算工具，與國立政治大學教務處無涉；資料整理自公開之必修／輔系科目表與課程查詢系統，僅供修課規劃參考。  \n"
+        "2. 各系群修細則、擋修、雙主修／輔系重疊抵免與實際畢業資格認定，仍以**教務處、全人系統及各系所最新公告**為準。  \n"
+        "3. 本工具採免登入設計且不蒐集個人資料，重新整理或關閉分頁後勾選紀錄將重置，試算完成建議自行截圖保存。"
+    )
+
+  with col_btn:
+    if FEEDBACK_FORM_URL and "換成你的表單代碼" not in FEEDBACK_FORM_URL:
+      st.link_button(
+          "🐛 課綱勘誤／問題回報",
+          FEEDBACK_FORM_URL,
+          use_container_width=True,
+      )
+
+
 # ==============================================================================
 # 三、主程式入口與整體頁面組裝流程
 # ==============================================================================
 
 
 def main():
-  """主流程：初始化狀態 → 頂部選單 → 呼叫計算引擎 → 置頂圓餅圖 → 四大分頁內容。"""
+  """主流程：初始化狀態 → 頂部選單 → 計算引擎 → 置頂圓餅圖 → 四大分頁 → 頁尾。"""
   init_state()
   db = get_database()
 
@@ -160,12 +186,13 @@ def main():
   # 步驟 1：最上方身分設定列（左側主修 ＋ 右側動態雙輔）
   dept_data, active_tracks = render_header(db)
 
-  # 尚未選完系級前，僅顯示引導提示，不展開圓餅圖與課表
+  # 尚未選完系級前，僅顯示引導提示與頁尾，不展開圓餅圖與課表
   if dept_data is None:
     st.divider()
     st.info(
         "👆 請先在上方依序選擇「入學年度 → 學院 → 系所」，即可展開你的專屬學分儀表板與修課清單。"
     )
+    render_footer()
     return
 
   grade_label, max_grade_level = calculator.get_grade_from_admission_year(
@@ -251,6 +278,9 @@ def main():
       grade_label,
       max_grade_level,
   )
+
+  # 步驟 6：網站底部免責聲明與回饋表單
+  render_footer()
 
 
 if __name__ == "__main__":
