@@ -13,6 +13,42 @@ TABS = [
     ("選修", "🎯 選修"),
 ]
 
+STICKY_CHARTS_CSS = """
+<style>
+/* 1. 隱藏定位用錨點，不佔額外高度 */
+div[data-testid="stElementContainer"]:has(.sticky-charts-anchor),
+div.element-container:has(.sticky-charts-anchor) {
+    display: none !important;
+}
+
+/* 2. 解除主容器到圓餅圖外殼間的 overflow 限制（不動最外層 stMain 捲軸） */
+div[data-testid="stMainBlockContainer"],
+div[data-testid="stMainBlockContainer"] div:has(.sticky-charts-anchor) {
+    overflow: visible !important;
+}
+
+/* 3. 精準鎖定主頁 stVerticalBlock 下的直接子外殼（相容各版 Streamlit） */
+div[data-testid="stMainBlockContainer"] > div[data-testid="stVerticalBlock"] > div:has(.sticky-charts-anchor),
+div[data-testid="stMainBlockContainer"] > div:not([data-testid="stVerticalBlock"]) > div[data-testid="stVerticalBlock"] > div:has(.sticky-charts-anchor),
+div[data-testid="stMainBlockContainer"] > div:not([data-testid="stVerticalBlock"]) > div:not([data-testid="stVerticalBlock"]) > div[data-testid="stVerticalBlock"] > div:has(.sticky-charts-anchor) {
+    position: sticky !important;
+    top: 3.5rem;
+    z-index: 99;
+    width: 100%;
+    background-color: #FFFFFF;
+    padding: 0.2rem 0.5rem 0.35rem 0.5rem;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: 0 4px 10px -4px rgba(0, 0, 0, 0.08);
+}
+
+/* 4. 收緊置頂圓餅圖容器內部間距 */
+div[data-testid="stVerticalBlock"]:has(> div[data-testid="stElementContainer"] .sticky-charts-anchor),
+div[data-testid="stVerticalBlock"]:has(> div.element-container .sticky-charts-anchor) {
+    gap: 0.2rem !important;
+}
+</style>
+"""
+
 
 @st.cache_data
 def get_database():
@@ -50,7 +86,6 @@ def sync_required_defaults(dept_data, max_grade_level):
         for c in dept_data["courses"]
         if calculator.should_precheck_required(c, max_grade_level)
     }
-    # 清除舊系所殘留的勾選框暫存 key
     for k in [k for k in st.session_state if str(k).startswith("req_cb_")]:
       del st.session_state[k]
     st.session_state["last_major_context"] = context
@@ -77,32 +112,6 @@ def sync_track_states(active_tracks):
     if old_slot not in active_slots:
       del st.session_state["checked_track_uids"][old_slot]
       track_contexts.pop(old_slot, None)
-
-
-# 建好 Google 表單後，將縮短網址貼在引號內（留空 "" 時按鈕會自動隱藏）
-FEEDBACK_FORM_URL = "https://forms.gle/3UiNXnuz9JGwkbru6"
-
-
-def render_footer():
-    """網站底部：使用提醒、免責聲明與勘誤回報按鈕"""
-    st.divider()
-    col_info, col_btn = st.columns([4.5, 1.5], vertical_alignment="center")
-
-    with col_info:
-        st.caption(
-            "**⚠️ 免責聲明與使用提醒**  \n"
-            "1. 本網站為學生自製之非官方學分試算工具，與國立政治大學教務處無涉；資料整理自公開之必修／輔系科目表與課程查詢系統，僅供修課規劃參考。  \n"
-            "2. 各系群修細則、擋修、雙主修／輔系重疊抵免與實際畢業資格認定，仍以**教務處、全人系統及各系所最新公告**為準。  \n"
-            "3. 本工具採免登入設計且不蒐集個人資料，重新整理或關閉分頁後勾選紀錄將重置，試算完成建議自行截圖保存。"
-        )
-
-    with col_btn:
-        if FEEDBACK_FORM_URL and "換成你的表單代碼" not in FEEDBACK_FORM_URL:
-            st.link_button(
-                "🐛 課綱勘誤／問題回報",
-                FEEDBACK_FORM_URL,
-                use_container_width=True,
-            )
 
 
 def main():
@@ -166,36 +175,18 @@ def main():
       gen_ed_domain_choices=st.session_state["gen_ed_domain_choices"],
   )
 
-  st.markdown(
-      """
-      <style>
-      /* 1. 隱藏定位用的空白錨點，避免圓餅圖上方多出一條空白 */
-      div[data-testid="stElementContainer"]:has(.sticky-charts-anchor) {
-          display: none;
-      }
+  st.divider()
 
-      /* 2. 解除主容器到圓餅圖外殼之間所有層級的 overflow 限制 */
-      div[data-testid="stMainBlockContainer"],
-      div[data-testid="stMainBlockContainer"] div:has(.sticky-charts-anchor) {
-          overflow: visible !important;
-      }
+  # 3. 中間：單排緊湊圓餅圖舞台（下滑時固定保持在畫面上方）
+  st.markdown(STICKY_CHARTS_CSS, unsafe_allow_html=True)
+  with st.container():
+    st.markdown(
+        '<div class="sticky-charts-anchor"></div>', unsafe_allow_html=True
+    )
+    render_charts_area(st.session_state["active_tab"], result)
 
-      /* 3. 把 sticky 套在主頁 stVerticalBlock 的直接子外殼（與下方課程並列，才有空間跟著捲動） */
-      div[data-testid="stVerticalBlock"]:has(> div div[data-testid="stVerticalBlock"] .sticky-charts-anchor) > div:has(.sticky-charts-anchor),
-      div[data-testid="stVerticalBlock"]:has(> div[data-testid="stVerticalBlock"] .sticky-charts-anchor) > div[data-testid="stVerticalBlock"]:has(.sticky-charts-anchor) {
-          position: sticky !important;
-          top: 3.5rem;
-          z-index: 99;
-          width: 100%;
-          background-color: #FFFFFF;
-          padding: 0.35rem 0.5rem 0.55rem 0.5rem;
-          border-bottom: 1px solid #E2E8F0;
-          box-shadow: 0 4px 10px -4px rgba(0, 0, 0, 0.08);
-      }
-      </style>
-      """,
-      unsafe_allow_html=True,
-  )
+  for msg in result["warnings"]:
+    st.warning(msg)
 
   st.divider()
 
@@ -225,7 +216,7 @@ def main():
       grade_label,
       max_grade_level,
   )
-  render_footer()
+
 
 if __name__ == "__main__":
   main()
