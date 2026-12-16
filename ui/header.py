@@ -93,7 +93,7 @@ def _is_valid_track_item(item, track_kind, home_depnum, picked_depnums):
 def render_header(db):
     """
     頂部列：
-    - 左側：入學年度 | 學院 | 學系（傳院大一大二預選不分系；法學院預選法律學系）
+    - 左側：入學年度 | 學院 | 學系（傳院大一大二預選不分系；法學院／資訊學院等單一學系自動預選）
     - 右側：動態雙輔格（雙/輔 | 年度 | 學院 | 學系），最多 1 雙 2 輔
     """
     left_col, right_col = st.columns([4.3, 5.7], gap="large")
@@ -178,6 +178,9 @@ def render_header(db):
                         )
                         if matched:
                             st.session_state["major_dept"] = matched
+                    elif len(col_depts) == 1:
+                        # 該學院僅設單一學系（如資訊學院 -> 資訊科學系），自動填入
+                        st.session_state["major_dept"] = col_depts[0]["label"]
 
                 with c_dept:
                     major_dept_label = st.selectbox(
@@ -196,9 +199,9 @@ def render_header(db):
                             f"💡 傳播學院大{'一' if grade_num == 1 else '二'}為不分系，"
                             f"已自動預選「{major_dept_label}」（亦可手動切換分流學系）。"
                         )
-                    elif major_college == "法學院" and cur_dn == "601":
+                    elif len(col_depts) == 1:
                         auto_select_note = (
-                            f"💡 法學院內部為單一學系，已自動預選「{major_dept_label}」。"
+                            f"💡 {major_college}學士班僅設單一學系，已自動預選「{major_dept_label}」。"
                         )
 
         if auto_select_note:
