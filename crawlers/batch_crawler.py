@@ -10,7 +10,6 @@ from bs4 import BeautifulSoup
 import requests
 
 BASE_URL = "https://moltke.nccu.edu.tw/tsreqsub_SSO/"
-# Replace with the working MAIN_URL you used for 115
 
 
 MAIN_URL = "https://moltke.nccu.edu.tw/tsreqsub_SSO/login.tsreqsub?selyy=115"

@@ -1,8 +1,26 @@
+"""
+app.py — 政大學分可視化網站主入口程式（Streamlit 渲染協調層）
+
+【程式功能】
+作為整體應用程式的啟動入口，負責設定網頁組態、透過 @st.cache_data 快取全校課程
+資料庫、管理跨分頁共享的 st.session_state 勾選狀態，並依序串接：
+「頂部身分選單（ui/header.py） → 學分計算引擎（core/calculator.py） →
+中段置頂圓餅圖儀表板（ui/charts_area.py） → 下方四大功能分頁（ui/tabs_content.py）」。
+
+【執行方式】
+- 本機開發：./venv/bin/python -m streamlit run app.py
+- 雲端部署：由 Streamlit Community Cloud 直接指定 app.py 啟動
+"""
+
 import streamlit as st
 from core import calculator, data_loader
 from ui.charts_area import render_charts_area
 from ui.header import render_header
 from ui.tabs_content import render_tab_content
+
+# ==============================================================================
+# 一、頁面組態、分頁常數與置頂圓餅圖樣式（CSS）
+# ==============================================================================
 
 st.set_page_config(page_title="政大學分可視化網站", page_icon="🎓", layout="wide")
 
@@ -13,6 +31,7 @@ TABS = [
     ("選修", "🎯 選修"),
 ]
 
+# 透過 CSS :has() 精準鎖定含 .sticky-charts-anchor 的容器，實現下滑時圓餅圖置頂固定
 STICKY_CHARTS_CSS = """
 <style>
 /* 1. 隱藏定位用錨點，不佔額外高度 */
@@ -50,12 +69,19 @@ div[data-testid="stVerticalBlock"]:has(> div.element-container .sticky-charts-an
 """
 
 
+# ==============================================================================
+# 二、資料快取與 Session State 狀態管理函式
+# ==============================================================================
+
+
 @st.cache_data
 def get_database():
+  """載入並快取全校必修、輔系、通識、選修與規則資料庫，避免每次點擊重讀硬碟。"""
   return data_loader.load_all_data()
 
 
 def init_state():
+  """初始化所有跨分頁共享的 st.session_state 預設欄位。"""
   defaults = {
       "active_tab": "總學分",
       "total_donut_expanded": False,
@@ -74,11 +100,12 @@ def init_state():
 
 
 def _set_tab(tab_key):
+  """切換目前作用中的功能分頁。"""
   st.session_state["active_tab"] = tab_key
 
 
 def sync_required_defaults(dept_data, max_grade_level):
-  """僅在切換入學年度或本系時，依入學年度重新初始化預設勾選的必修集合"""
+  """僅在切換入學年度或本系時，依入學年度重新初始化預設勾選的必修集合。"""
   context = (dept_data["key"], max_grade_level)
   if st.session_state["last_major_context"] != context:
     st.session_state["checked_req_uids"] = {
@@ -86,13 +113,14 @@ def sync_required_defaults(dept_data, max_grade_level):
         for c in dept_data["courses"]
         if calculator.should_precheck_required(c, max_grade_level)
     }
+    # 清除舊系所殘留的核取方塊暫存 key
     for k in [k for k in st.session_state if str(k).startswith("req_cb_")]:
       del st.session_state[k]
     st.session_state["last_major_context"] = context
 
 
 def sync_track_states(active_tracks):
-  """管理雙主修／輔系的勾選集合，僅在該格更換科系時重置"""
+  """管理雙主修／輔系的勾選集合，僅在該槽位更換或移除科系時重置對應狀態。"""
   active_slots = set()
   track_contexts = st.session_state["last_track_contexts"]
 
@@ -108,13 +136,20 @@ def sync_track_states(active_tracks):
         del st.session_state[k]
       track_contexts[slot] = tkey
 
+  # 清理已移除的雙輔槽位殘留狀態
   for old_slot in list(st.session_state["checked_track_uids"].keys()):
     if old_slot not in active_slots:
       del st.session_state["checked_track_uids"][old_slot]
       track_contexts.pop(old_slot, None)
 
 
+# ==============================================================================
+# 三、主程式入口與整體頁面組裝流程
+# ==============================================================================
+
+
 def main():
+  """主流程：初始化狀態 → 頂部選單 → 呼叫計算引擎 → 置頂圓餅圖 → 四大分頁內容。"""
   init_state()
   db = get_database()
 
@@ -122,10 +157,10 @@ def main():
     st.error("在 data/raw/ 找不到 dept_*.json 必修表檔案，請確認資料夾路徑。")
     st.stop()
 
-  # 1. 最上方：左側[入學年度/學院/系所] ＋ 右側[動態雙輔格]
+  # 步驟 1：最上方身分設定列（左側主修 ＋ 右側動態雙輔）
   dept_data, active_tracks = render_header(db)
 
-  # 尚未選完系級前，不顯示中下半部的圓餅圖與分頁表格
+  # 尚未選完系級前，僅顯示引導提示，不展開圓餅圖與課表
   if dept_data is None:
     st.divider()
     st.info(
@@ -139,7 +174,7 @@ def main():
   sync_required_defaults(dept_data, max_grade_level)
   sync_track_states(active_tracks)
 
-  # 2. 從獨立保存的集合讀取勾選狀態（不受分頁切換影響）
+  # 步驟 2：彙整跨分頁勾選狀態，送入純 Python 計算引擎取得所有學分與警示
   checked_req_uids = set(st.session_state["checked_req_uids"])
   selected_gen_ed = [
       db["gen_ed_map"][cid]
@@ -177,7 +212,7 @@ def main():
 
   st.divider()
 
-  # 3. 中間：單排緊湊圓餅圖舞台（下滑時固定保持在畫面上方）
+  # 步驟 3：中段置頂圓餅圖儀表板與學制警示訊息
   st.markdown(STICKY_CHARTS_CSS, unsafe_allow_html=True)
   with st.container():
     st.markdown(
@@ -190,7 +225,7 @@ def main():
 
   st.divider()
 
-  # 4. 四個分頁圖樣按鈕（總學分 / 必修 / 通識 / 選修）
+  # 步驟 4：四大功能分頁切換按鈕（總學分 / 必修 / 通識 / 選修）
   tab_cols = st.columns(4)
   for idx, (tab_key, tab_label) in enumerate(TABS):
     is_active = st.session_state["active_tab"] == tab_key
@@ -206,7 +241,7 @@ def main():
 
   st.write("")
 
-  # 5. 下方：對應分頁的操作內容
+  # 步驟 5：下方對應分頁的操作內容
   render_tab_content(
       st.session_state["active_tab"],
       db,
