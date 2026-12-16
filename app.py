@@ -168,11 +168,31 @@ def main():
 
   st.divider()
 
-  # 3. 中間：動態圓餅圖舞台（隨目前分頁即時切換）
-  render_charts_area(st.session_state["active_tab"], result)
-
-  for msg in result["warnings"]:
-    st.warning(msg)
+  # 3. 中間：動態圓餅圖舞台（下滑時固定保持在畫面上方）
+  st.markdown(
+      """
+      <style>
+      div[data-testid="stMainBlockContainer"],
+      div[data-testid="stMainBlockContainer"] > div[data-testid="stVerticalBlock"] {
+          overflow: visible !important;
+      }
+      div[data-testid="stVerticalBlock"]:has(.sticky-charts-anchor):not(:has(div[data-testid="stVerticalBlock"] .sticky-charts-anchor)) {
+          position: sticky;
+          top: 2.85rem;
+          z-index: 999;
+          width: 100%;
+          background-color: #FFFFFF;
+          padding: 0.35rem 0.5rem 0.55rem 0.5rem;
+          border-bottom: 1px solid #E2E8F0;
+          box-shadow: 0 4px 10px -4px rgba(0, 0, 0, 0.08);
+      }
+      </style>
+      """,
+      unsafe_allow_html=True,
+  )
+  with st.container():
+    st.markdown('<div class="sticky-charts-anchor"></div>', unsafe_allow_html=True)
+    render_charts_area(st.session_state["active_tab"], result)
 
   st.divider()
 
