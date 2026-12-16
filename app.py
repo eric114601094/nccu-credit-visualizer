@@ -166,20 +166,26 @@ def main():
       gen_ed_domain_choices=st.session_state["gen_ed_domain_choices"],
   )
 
-  st.divider()
-
-  # 3. 中間：動態圓餅圖舞台（下滑時固定保持在畫面上方）
   st.markdown(
       """
       <style>
+      /* 1. 隱藏定位用的空白錨點，避免圓餅圖上方多出一條空白 */
+      div[data-testid="stElementContainer"]:has(.sticky-charts-anchor) {
+          display: none;
+      }
+
+      /* 2. 解除主容器到圓餅圖外殼之間所有層級的 overflow 限制 */
       div[data-testid="stMainBlockContainer"],
-      div[data-testid="stMainBlockContainer"] > div[data-testid="stVerticalBlock"] {
+      div[data-testid="stMainBlockContainer"] div:has(.sticky-charts-anchor) {
           overflow: visible !important;
       }
-      div[data-testid="stVerticalBlock"]:has(.sticky-charts-anchor):not(:has(div[data-testid="stVerticalBlock"] .sticky-charts-anchor)) {
-          position: sticky;
-          top: 2.85rem;
-          z-index: 999;
+
+      /* 3. 把 sticky 套在主頁 stVerticalBlock 的直接子外殼（與下方課程並列，才有空間跟著捲動） */
+      div[data-testid="stVerticalBlock"]:has(> div div[data-testid="stVerticalBlock"] .sticky-charts-anchor) > div:has(.sticky-charts-anchor),
+      div[data-testid="stVerticalBlock"]:has(> div[data-testid="stVerticalBlock"] .sticky-charts-anchor) > div[data-testid="stVerticalBlock"]:has(.sticky-charts-anchor) {
+          position: sticky !important;
+          top: 3.5rem;
+          z-index: 99;
           width: 100%;
           background-color: #FFFFFF;
           padding: 0.35rem 0.5rem 0.55rem 0.5rem;
@@ -190,9 +196,6 @@ def main():
       """,
       unsafe_allow_html=True,
   )
-  with st.container():
-    st.markdown('<div class="sticky-charts-anchor"></div>', unsafe_allow_html=True)
-    render_charts_area(st.session_state["active_tab"], result)
 
   st.divider()
 
